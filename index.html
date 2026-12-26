@@ -1,1168 +1,624 @@
 <!DOCTYPE html>
-<html lang="ko" data-lang="bi" data-theme="light">
+<html lang="ko" data-lang="ko" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>황인하 (Inha Hwang / HyperBlaze) — 2026 Portfolio</title>
-  <meta name="description" content="2026 Portfolio of Inha Hwang (HyperBlaze) — Busan Il Science High School. AI/ML Systems, Sensor Fusion, Open-Source LLM Architecture, and Agent Harnesses." />
+  <title>황인하 (Inha Hwang) — Resume</title>
+  <meta name="description" content="Resume and technical archive of Inha Hwang (HyperBlaze) — Busan Il Science High School. ML Systems, Frontier LLM Implementations, Sensor Fusion, and Agent Harnesses." />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="#top" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span data-i18n="ko">황인하</span>
-        <span data-i18n="en">Inha Hwang</span>
-        <span class="brand-muted">@HyperBlaze456</span>
-      </a>
-
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-links">
-          <li><a href="#awards"><span data-i18n="ko">수상 · R&amp;E</span><span data-i18n="en">Awards</span></a></li>
-          <li><a href="#instructkr">Instruct.kr</a></li>
-          <li><a href="#research"><span data-i18n="ko">연구 · 예정발표</span><span data-i18n="en">Research</span></a></li>
-          <li><a href="#engineering"><span data-i18n="ko">엔지니어링</span><span data-i18n="en">Engineering</span></a></li>
-          <li><a href="#talks"><span data-i18n="ko">발표 · 탐구</span><span data-i18n="en">Talks</span></a></li>
-          <li><a href="#stack"><span data-i18n="ko">기술 스택</span><span data-i18n="en">Stack</span></a></li>
-        </ul>
-      </nav>
-
-      <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn active" data-lang-target="bi" aria-pressed="true">한·영</button>
-          <button type="button" class="lang-btn" data-lang-target="ko" aria-pressed="false">KO</button>
-          <button type="button" class="lang-btn" data-lang-target="en" aria-pressed="false">EN</button>
-        </div>
-        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch to dark theme">☾</button>
+  <div class="page">
+    <!-- TOP BAR -->
+    <nav class="topbar" aria-label="Navigation">
+      <div class="view-tabs" role="tablist">
+        <button type="button" class="view-tab active" data-view="resume" role="tab" aria-selected="true">
+          <span data-i18n="ko">이력서</span><span data-i18n="en">Resume</span>
+        </button>
+        <button type="button" class="view-tab" data-view="archive" role="tab" aria-selected="false">
+          <span data-i18n="ko">세미나 · 아카이브</span><span data-i18n="en">Seminars &amp; Archive</span>
+        </button>
       </div>
-    </div>
-  </header>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-eyebrow">
-          <span>2026 PORTFOLIO ARCHIVE</span>
+      <div class="controls">
+        <div class="lang-group" role="group" aria-label="Language">
+          <button type="button" class="ctrl-btn active" data-lang-target="ko" aria-pressed="true">KO</button>
+          <span class="ctrl-sep">/</span>
+          <button type="button" class="ctrl-btn" data-lang-target="en" aria-pressed="false">EN</button>
+        </div>
+        <span class="ctrl-sep">·</span>
+        <button type="button" id="print-btn" class="ctrl-btn">
+          <span data-i18n="ko">PDF 인쇄</span><span data-i18n="en">Print PDF</span>
+        </button>
+        <span class="ctrl-sep">·</span>
+        <button type="button" id="theme-toggle" class="ctrl-btn" aria-label="Switch to dark mode">Dark</button>
+      </div>
+    </nav>
+
+    <!-- ================================================================
+         VIEW 1: FORMAL 1–2 PAGE RESUME (DEFAULT & PRINT TARGET)
+         ================================================================ -->
+    <main id="view-resume" class="view-panel">
+      <header class="cv-header">
+        <div class="cv-name-row">
+          <h1 class="cv-name">
+            <span data-i18n="ko">황인하<span class="cv-name-alt">Inha Hwang</span></span>
+            <span data-i18n="en">Inha Hwang<span class="cv-name-alt">황인하</span></span>
+          </h1>
+          <span class="cv-updated">Updated 2026.12</span>
+        </div>
+        <p class="cv-tagline" data-i18n="ko">
+          부산일과학고등학교 1학년 · AI/ML 시스템, 프런티어 LLM 구현, UWB·IMU 센서 융합, 에이전트 하네스 연구·개발
+        </p>
+        <p class="cv-tagline" data-i18n="en">
+          Busan Il Science High School (Grade 10) · ML Systems, Frontier LLM Implementation, UWB–IMU Sensor Fusion, Agent Harnesses
+        </p>
+        <div class="cv-links">
+          <a href="https://github.com/HyperBlaze456" target="_blank" rel="noopener noreferrer">github.com/HyperBlaze456</a>
           <span>·</span>
-          <span data-i18n="ko">부산일과학고등학교 1학년</span>
-          <span data-i18n="en">BUSAN IL SCIENCE HIGH SCHOOL (GRADE 10)</span>
+          <a href="https://github.com/instructkr" target="_blank" rel="noopener noreferrer">github.com/instructkr</a>
+          <span>·</span>
+          <a href="./PORTFOLIO_2026.md">PORTFOLIO_2026.md</a>
         </div>
+      </header>
 
-        <h1 class="hero-title">
-          <span data-i18n="ko">황인하 <span class="handle">Inha Hwang · HyperBlaze</span></span>
-          <span data-i18n="en">Inha Hwang <span class="handle">황인하 · HyperBlaze</span></span>
-        </h1>
-
-        <p class="hero-lead" data-i18n="ko">
-          LLM 아키텍처·추론 시스템, 센서 융합(UWB·IMU), 신뢰할 수 있는 AI 에이전트 하네스를 바닥부터 설계하고 실측으로 검증합니다.
-          하드웨어 펌웨어와 순수 C 구현에서부터 전국 대회 수상 프로덕트와 인터랙티브 논문 세미나까지 직접 만듭니다.
-        </p>
-        <p class="hero-sub-en" data-i18n="sub-en">
-          Designing and empirically verifying LLM architectures, UWB–IMU sensor fusion, and reliable AI agent harnesses from first principles—spanning embedded firmware and pure-C kernels to national award-winning products and interactive paper seminars.
-        </p>
-        <p class="hero-lead" data-i18n="en">
-          Designing and empirically verifying LLM architectures, UWB–IMU sensor fusion, and reliable AI agent harnesses from first principles—spanning embedded firmware and pure-C kernels to national award-winning products and interactive paper seminars.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/HyperBlaze456" target="_blank" rel="noopener noreferrer">GitHub @HyperBlaze456 ↗</a>
-          <a class="btn" href="https://github.com/instructkr" target="_blank" rel="noopener noreferrer">Instruct.kr ↗</a>
-          <a class="btn" href="./PORTFOLIO_2026.md">
-            <span data-i18n="ko">전체 마크다운 아카이브 (PORTFOLIO_2026.md)</span>
-            <span data-i18n="en">Full Markdown Archive (PORTFOLIO_2026.md)</span>
-          </a>
-        </div>
-
-        <div class="stat-grid">
-          <div class="stat-card">
-            <div class="stat-val">4 Awards + R&amp;E</div>
-            <div class="stat-label" data-i18n="ko">장관상 · 부산 최우수상 · 전국 은상 · 금상 · 전국 R&amp;E 진출</div>
-            <div class="stat-label" data-i18n="en">Minister's · Grand · National Silver · Gold · National R&amp;E Finalist</div>
+      <!-- 1. HONORS & AWARDS -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">수상 및 전국 본선</span>
+          <span data-i18n="en">Honors &amp; Awards</span>
+        </h2>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>장관상 (과학기술정보통신부)</strong> — 2026 AI 동행 데모데이 전국 본선 <span class="ledger-note">한국과학창의재단, 책임·안전 AI 분과 (TOPA)</span></span>
+              <span data-i18n="en"><strong>Minister's Award (MSIT)</strong> — 2026 National AI Donghaeng Demo Day <span class="ledger-note">KOSAC, Responsible &amp; Safe AI Track (TOPA)</span></span>
+            </div>
           </div>
-          <div class="stat-card">
-            <div class="stat-val">10 Seminars</div>
-            <div class="stat-label" data-i18n="ko">Instruct.kr 주간 LLM·인프라 논문 발제 &amp; 자체 발표 엔진</div>
-            <div class="stat-label" data-i18n="en">Instruct.kr LLM/infra paper talks + custom Remotion engine</div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>최우수상 (부산광역시교육청)</strong> — 사제동행 2026 프롬프트 엔지니어링 학생경진대회 <span class="ledger-note">팀 DORO 대표 (모두바다)</span></span>
+              <span data-i18n="en"><strong>Grand Prize (Busan Metropolitan Office of Education)</strong> — 2026 Prompt Engineering Contest <span class="ledger-note">Team DORO Lead (ModuBada)</span></span>
+            </div>
           </div>
-          <div class="stat-card">
-            <div class="stat-val">86K+ LOC</div>
-            <div class="stat-label" data-i18n="ko">에이전트 하네스 ssenrah-trivium (1,840+ 자동 테스트)</div>
-            <div class="stat-label" data-i18n="en">Agent harness ssenrah-trivium (1,840+ automated tests)</div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>은상 (전국)</strong> — 제17회 전국 창의적 문제해결능력 경진대회 고등부 <span class="ledger-note">AI 학습코치 '하루쌤 2.0' 설계</span></span>
+              <span data-i18n="en"><strong>Silver Prize (National)</strong> — 17th National Creative Problem Solving Competition <span class="ledger-note">High School Division (HaruSsaem 2.0)</span></span>
+            </div>
           </div>
-          <div class="stat-card">
-            <div class="stat-val">2027 Presenter</div>
-            <div class="stat-label" data-i18n="ko">CNU 연계 연구 2건 내년 공식 발표자 선정</div>
-            <div class="stat-label" data-i18n="en">Selected 2027 presenter for 2 CNU research projects</div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.05</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>금상</strong> — 2026 부산 청소년과학탐구대회 과학토론 부문 <span class="ledger-note">SMR 폐열 정량 반박 / AI 의료진단 편향 대응</span></span>
+              <span data-i18n="en"><strong>Gold Prize</strong> — 2026 Busan Youth Science Inquiry Competition (Science Debate) <span class="ledger-note">Data-Center SMRs / Clinical AI Fairness</span></span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.12</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>전국 본선 진출 (결과 대기중)</strong> — 2026 과학영재 창의연구(R&amp;E) AI·정보 부문 <span class="ledger-note">정보1B 1저자 (UWB·IMU GaitFusion)</span></span>
+              <span data-i18n="en"><strong>National Finalist (Results Pending)</strong> — 2026 National Science Gifted R&amp;E (AI/CS) <span class="ledger-note">First Author, Team 1B (GaitFusion)</span></span>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SECTION 1: AWARDS & NATIONAL FINALS -->
-    <section id="awards" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">01 · HONORS &amp; NATIONAL FINALS</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">핵심 수상 및 전국 본선</span>
-              <span data-i18n="en">Flagship Awards &amp; National Finals</span>
-            </h2>
-            <p class="section-subtitle" data-i18n="sub-en">Flagship Awards &amp; National R&amp;E Finalist Projects (2026)</p>
-          </div>
-        </div>
-
-        <div class="stack-list">
-          <!-- 1.1 TOPA -->
-          <article class="card card-featured accent-gold">
-            <div class="card-top">
-              <span class="badge gold"><span data-i18n="ko">🏆 장관상 · Minister's Award</span><span data-i18n="en">🏆 Minister's Award</span></span>
-              <div class="card-meta">
-                <span>2026.11</span>
-                <span>·</span>
-                <span data-i18n="ko">과기정통부 / 한국과학창의재단 · AI 동행 데모데이 전국 본선</span>
-                <span data-i18n="en">MSIT / KOSAC · National AI Donghaeng Demo Day</span>
+      <!-- 2. SELECTED COMPETITIONS & R&E -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">주요 대회 및 R&amp;E 연구</span>
+          <span data-i18n="en">Flagship Competitions &amp; R&amp;E Research</span>
+        </h2>
+        <div class="entries">
+          <!-- GaitFusion -->
+          <article class="entry">
+            <span class="entry-date">2026.03–12</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">UWB·IMU 융합 일상 보행 측정·분석 시스템 (GaitFusion)</span>
+                  <span data-i18n="en">Daily Gait Measurement &amp; Analysis via UWB–IMU Fusion (GaitFusion)</span>
+                </h3>
+                <span class="entry-links">
+                  <a href="https://github.com/HyperBlaze456/uwb-firmware" target="_blank" rel="noopener noreferrer">firmware</a>
+                  <a href="https://github.com/HyperBlaze456/gaitfusion" target="_blank" rel="noopener noreferrer">fusion</a>
+                  <a href="https://github.com/HyperBlaze456/uwb-health-server" target="_blank" rel="noopener noreferrer">server</a>
+                </span>
               </div>
-            </div>
-            <h3 class="card-title">
-              <span data-i18n="ko">TOPA (톺아) — 근거를 보여주고 개인정보를 가려주는 AI 콘텐츠 위험 판독기</span>
-              <span data-i18n="en">TOPA — Evidence-Backed AI Content Risk Inspector &amp; Privacy Pipeline</span>
-            </h3>
-            <p class="card-sub-en" data-i18n="sub-en">Evidence-Backed AI Content Risk Inspector &amp; Privacy-Preserving Pipeline · Team 매헬스월드 (446 commits)</p>
-            <p class="card-desc" data-i18n="ko">
-              웹페이지 본문을 선택하면 AI 글 가능성·환각·기만·개인정보·편향·학교폭력 6개 축을 0–3등급과 문장·단어 단위 근거 하이라이팅으로 시각화하는 Chrome 확장 + FastAPI 판독 파이프라인.
-              개인정보 NER은 PyTorch를 제거한 로컬 ONNX Runtime으로 추론해 디스크 저장 0·외부 전송 전 마스킹을 강제하고, OpenTelemetry 기반 실시간 단계별 관제 뷰를 구축했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              A Chrome extension and FastAPI scoring server that inspects selected web text across six risk axes (AI-text, hallucination, deception, PII, bias, school violence) with 0–3 grades and span-level highlights. Runs local ONNX Runtime NER for zero-persistence PII masking before external calls, paired with an OpenTelemetry step-replay admin console.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">Deception AUROC 0.98</span>
-              <span class="metric-pill">AI-Text AUROC 0.89</span>
-              <span class="metric-pill">Bias / Hallucination 0.85+</span>
-              <span class="metric-pill">PII FP 0 / 1,441</span>
-              <span class="metric-pill">1,105 Unit + 110 E2E Tests</span>
-            </div>
-            <details class="tech-details">
-              <summary>
-                <span data-i18n="ko">검증 수치 및 기술 스택 보기</span>
-                <span data-i18n="en">View verified benchmarks &amp; stack</span>
-              </summary>
-              <ul class="detail-list" data-i18n="ko">
-                <li><strong>엄격한 Hold-out 검증</strong>: AI 글 문체 AUROC 0.89 (KatFish), 기만·오도 AUROC 0.98 (60편, 정상 오탐 0/30), 환각 AUROC 0.85 (60편), 편향 규칙 단독 0.65 → 하이브리드 0.85–0.90 (KoSBi), 학교폭력 25/30 탐지 (오탐 0/30), 개인정보 형식 번호 23/23 탐지 및 1,441편 오탐 0.</li>
-                <li><strong>로컬 ONNX 최적화</strong>: <code>seongyeon1/ko-pii-ner-roberta-base</code>를 이미지 빌드 시 ONNX로 변환·PyTorch 제외 배포, 1,483편 PyTorch↔ONNX 동등성 검증.</li>
-                <li><strong>기술 스택</strong>: Python, FastAPI, TypeScript, Chrome MV3, ONNX Runtime, Kiwi, OpenTelemetry, OpenRouter.</li>
+              <div class="entry-role" data-i18n="ko">2026 전국 과학영재 창의연구(R&amp;E) 정보1B 1저자 · 전국 본선 진출 (결과 대기중)</div>
+              <div class="entry-role" data-i18n="en">First Author, 2026 National Science Gifted R&amp;E (CS/AI) · National Finalist (Pending)</div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li>ESP32-S3·DW3000·MPU6050 발목 태그·앵커 세트와 100 Hz 바이너리 프로토콜 자체 제작 — 실측 <strong>99.5 Hz</strong>, 정지 표준편차 <strong>1.93 cm</strong>, 14,636샘플 <strong>누락 0회</strong>.</li>
+                <li>IMU 정강이 법선 기반 <strong>±60° 상한 제약 융합(ES-EKF+ZUPT+RTS)</strong>으로 지속적 신체 가림 NLOS 해결 — 실제 56.1 m 보행 <strong>56.0 m(오차 0.1 m)</strong>, 183명 공개 MoCap 위치 오차 <strong>5.2 / 8.8 cm</strong>(비대칭 게이팅 24.6 / 28.4 cm), 보폭 오차 <strong>1.3 cm</strong>.</li>
+                <li>무손실 수집 서버와 보행 논문 52편 기반 RAG 리포트 서버 검증기 구축 — 주입 수치·인용 오류 <strong>107/108(99%)</strong> 검출, 27편 전체 <strong>오검출 0편</strong>.</li>
               </ul>
-              <ul class="detail-list" data-i18n="en">
-                <li><strong>Strict blind benchmarks</strong>: AI-Text AUROC 0.89 (KatFish), Deception AUROC 0.98 (0/30 benign FP), Hallucination AUROC 0.85, Bias 0.65 rule-only → 0.85–0.90 hybrid (KoSBi), School Violence 25/30 detected with 0/30 FP, PII 23/23 format hits with 0/1,441 FP.</li>
-                <li><strong>PyTorch-free ONNX deployment</strong>: Exported <code>ko-pii-ner-roberta-base</code> to ONNX Runtime and verified span/probability parity across 1,483 texts.</li>
-                <li><strong>Stack</strong>: Python, FastAPI, TypeScript, Chrome MV3, ONNX Runtime, Kiwi, OpenTelemetry, OpenRouter.</li>
+              <ul class="entry-bullets" data-i18n="en">
+                <li>Built custom ESP32-S3/DW3000/MPU6050 ankle tags, 4-anchor network, and 100 Hz binary telemetry — measured <strong>99.5 Hz</strong>, <strong>1.93 cm</strong> static std, and <strong>0 drops</strong> across 14,636 samples.</li>
+                <li>Solved persistent body-occluded NLOS via IMU shin-normal <strong>±60° upper-bound constraints</strong> (ES-EKF + ZUPT + RTS): <strong>56.0 m vs. 56.1 m</strong> real walk, and <strong>5.2 / 8.8 cm</strong> position error on 183-subject MoCap (vs. 24.6 / 28.4 cm gating baseline; stride error <strong>1.3 cm</strong>).</li>
+                <li>Engineered lossless archival server and 52-paper grounded RAG report verifier catching <strong>107/108 (99%)</strong> injected numerical/citation errors with <strong>0 false alarms</strong>.</li>
               </ul>
-            </details>
+            </div>
           </article>
 
-          <!-- 1.2 ModuBada / Donghaeng -->
-          <article class="card card-featured accent-gold">
-            <div class="card-top">
-              <span class="badge gold"><span data-i18n="ko">🏆 최우수상 · Busan Grand Prize</span><span data-i18n="en">🏆 Busan Grand Prize</span></span>
-              <div class="card-meta">
-                <span>2026.05–08</span>
-                <span>·</span>
-                <span data-i18n="ko">부산광역시교육청 · 사제동행 2026 프롬프트 엔지니어링 학생경진대회 (팀 DORO 대표)</span>
-                <span data-i18n="en">Busan Metropolitan Office of Education · 2026 Prompt Engineering Contest (Team DORO Lead)</span>
+          <!-- TOPA -->
+          <article class="entry">
+            <span class="entry-date">2026.10–11</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">TOPA (톺아) — 근거 제시·개인정보 마스킹 AI 콘텐츠 위험 판독기</span>
+                  <span data-i18n="en">TOPA — Evidence-Backed AI Content Risk Inspector &amp; PII Masking Pipeline</span>
+                </h3>
+                <span class="entry-role" data-i18n="ko">장관상 · 매헬스월드</span>
+                <span class="entry-role" data-i18n="en">Minister's Award</span>
               </div>
-            </div>
-            <h3 class="card-title">
-              <span data-i18n="ko">모두바다 (동행) — 부산 해양 안전·배리어프리 AI 여행 플랫폼</span>
-              <span data-i18n="en">ModuBada (Donghaeng) — Coastal-Safety &amp; Barrier-Free AI Travel Platform</span>
-            </h3>
-            <p class="card-sub-en" data-i18n="sub-en">Native Android (Jetpack Compose) + FastAPI Backend · 89 commits (41 app + 48 backend)</p>
-            <p class="card-desc" data-i18n="ko">
-              "지금 그 바닷가에 가면 하려던 걸 할 수 있는가"를 0–100점으로 답하는 부산 해안 안전·무장애 여행 앱.
-              참고 논문 19편에 근거한 비보상적 해안 접근 지수를 앱·서버에 1:1 동일 구현하고, LLM이 뼈대를 짜면 서버가 기상청·국립해양조사원·행안부·한국관광공사·네이버·TMap 6개 실데이터로 사실을 채우는 SSE AI 플래너와 계단 제외 도보 길찾기를 구축했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              A native Android and FastAPI platform translating real-time coastal hazards and accessibility data into actionable travel decisions. Implements a 19-paper non-compensatory Spot Access Index identically on client and server, paired with a server-grounded SSE AI itinerary planner integrating 6 public/mapping APIs and TMap stair-free pedestrian routing.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">19-Paper Access Index</span>
-              <span class="metric-pill">6 Live Public/Map APIs</span>
-              <span class="metric-pill">5 km Per-Spot Grid</span>
-              <span class="metric-pill">240+ Automated Tests</span>
-            </div>
-            <details class="tech-details">
-              <summary>
-                <span data-i18n="ko">아키텍처 및 검증 상세 보기</span>
-                <span data-i18n="en">View architecture &amp; verification details</span>
-              </summary>
-              <ul class="detail-list" data-i18n="ko">
-                <li><strong>비보상적 접근 지수</strong>: WMO 영향기반예보·CIT/HCI 문헌 기반. 차단 요인(특보·파고·바람·이안류·쓰나미)만 감점, 그룹 <code>max()</code>로 이중감점 차단, 활동 게이팅(<code>coastal</code>/<code>waterEntry</code>) 적용.</li>
-                <li><strong>정직한 배리어프리 &amp; 보안</strong>: <code>barrierFree</code>와 <code>barrierFreeSurveyed</code>를 분리해 과대 주장을 방지하고, 모든 API Secret을 백엔드 프록시에만 격리.</li>
-                <li><strong>기술 스택</strong>: Kotlin, Jetpack Compose, Hilt, Room, Naver Map SDK, FastAPI, PostgreSQL/SQLite, Docker, AWS Lightsail.</li>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li>웹 본문의 6대 위험(AI 글·환각·기만·개인정보·편향·학교폭력)을 0–3등급과 문장·단어 단위 근거로 시각화하는 Chrome 확장 + FastAPI 서버 + OpenTelemetry 단계별 관제 뷰 구현.</li>
+                <li>로컬 <strong>ONNX Runtime NER</strong>(PyTorch 제거, 1,483편 동등성 검증)로 디스크 저장 0·외부 호출 전 PII 마스킹 강제.</li>
+                <li>Blind 평가: 기만 <strong>AUROC 0.98</strong>, AI 문체 <strong>0.89</strong>, 환각 <strong>0.85</strong>, 편향 <strong>0.85–0.90</strong>, 학교폭력 <strong>25/30(오탐 0)</strong>, PII 오탐 <strong>0/1,441</strong>; 자동 테스트 <strong>1,105 + E2E 110개</strong> 통과.</li>
               </ul>
-              <ul class="detail-list" data-i18n="en">
-                <li><strong>Non-compensatory index</strong>: Grounded in WMO impact-based forecasting and CIT/HCI literature; deducts only physical hazards with group-max deduplication, decaying compound weights, and <code>coastal</code>/<code>waterEntry</code> activity gating.</li>
-                <li><strong>Honest accessibility &amp; key isolation</strong>: Separated verified accessibility from surveyed listings, kept all external API secrets strictly server-side, and validated with 240+ contract/regression tests.</li>
-                <li><strong>Stack</strong>: Kotlin, Jetpack Compose, Hilt, Room, Naver Map SDK, FastAPI, PostgreSQL/SQLite, Docker, AWS Lightsail.</li>
+              <ul class="entry-bullets" data-i18n="en">
+                <li>Built Chrome MV3 extension, FastAPI scoring server, and OpenTelemetry replay console inspecting six risk axes with span-level evidence under a centralized grading policy.</li>
+                <li>Deployed PyTorch-free local <strong>ONNX Runtime NER</strong> (verified parity across 1,483 texts) enforcing zero disk persistence and pre-egress PII masking.</li>
+                <li>Held-out results: Deception <strong>AUROC 0.98</strong>, AI-Text <strong>0.89</strong>, Hallucination <strong>0.85</strong>, Bias <strong>0.85–0.90</strong>, School Violence <strong>25/30 (0 FP)</strong>, PII <strong>0/1,441 FP</strong>; <strong>1,105 unit + 110 E2E tests</strong> passing.</li>
               </ul>
-            </details>
-          </article>
-
-          <!-- 1.3 CPS17 -->
-          <article class="card card-featured accent-gold">
-            <div class="card-top">
-              <span class="badge gold"><span data-i18n="ko">🥈 은상 · National Silver Prize</span><span data-i18n="en">🥈 National Silver Prize</span></span>
-              <div class="card-meta">
-                <span>2026.08</span>
-                <span>·</span>
-                <span data-i18n="ko">제17회 전국 창의적 문제해결능력 경진대회 (고등부)</span>
-                <span data-i18n="en">17th National Creative Problem Solving Competition (High School)</span>
-              </div>
-            </div>
-            <h3 class="card-title">
-              <span data-i18n="ko">하루쌤 2.0 — 신뢰도·인과 검증 기반 학교 AI 학습코치 재설계</span>
-              <span data-i18n="en">HaruSsaem 2.0 — Calibrated, Anti-Feedback-Loop AI Learning Coach Design</span>
-            </h3>
-            <p class="card-sub-en" data-i18n="sub-en">Causal System Diagnosis &amp; Fair Decision Architecture under a 20% Deferral Gate</p>
-            <p class="card-desc" data-i18n="ko">
-              학교 AI 학습코치 '하루쌤 1.0'의 10개 학생·교사·학부모 민원을 프록시 타당성·판단 고착 피드백 루프·성과 편향 목적함수·정보 흐름 실패 4대 메커니즘으로 귀납 분석하고, 신규 감지 채널 0개 원칙 아래 재설계했습니다.
-              환경 지표 3종(접속 시간·시간대·카메라)을 배제하고 연습(85–90%)과 공통 기준 문제(10–15%) 표집을 분리해 자기확증 루프를 끊었으며, 9대 판단 원칙·20% 보류 게이트·삼자 공개 필터를 수립했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Diagnosed 10 stakeholder grievances into four structural failure modes (proxy confounding, self-confirming feedback lock-in, narrow objectives, leaked reports) and redesigned the system with zero new surveillance channels—dropping 3 environment-confounded signals, decoupling practice (85–90%) from standardized benchmark probes (10–15%), and codifying 9 principles under a 20% deferral gate.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">0 New Surveillance Channels</span>
-              <span class="metric-pill">85–90% Practice / 10–15% Benchmark</span>
-              <span class="metric-pill">9 Principles · ≤20% Deferral Gate</span>
             </div>
           </article>
 
-          <!-- 1.4 Science Debate -->
-          <article class="card card-featured accent-gold">
-            <div class="card-top">
-              <span class="badge gold"><span data-i18n="ko">🥇 금상 · Gold Prize</span><span data-i18n="en">🥇 Gold Prize</span></span>
-              <div class="card-meta">
-                <span>2026.04–05</span>
-                <span>·</span>
-                <span data-i18n="ko">2026 부산 청소년과학탐구대회 과학토론 부문 (2인 팀)</span>
-                <span data-i18n="en">2026 Busan Youth Science Inquiry Competition — Science Debate (2-Member Team)</span>
+          <!-- ModuBada -->
+          <article class="entry">
+            <span class="entry-date">2026.05–08</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">모두바다 (동행) — 부산 해양 안전·배리어프리 AI 여행 플랫폼</span>
+                  <span data-i18n="en">ModuBada (Donghaeng) — Coastal-Safety &amp; Barrier-Free AI Travel Platform</span>
+                </h3>
+                <span class="entry-role" data-i18n="ko">부산 최우수상 · 팀 DORO 대표</span>
+                <span class="entry-role" data-i18n="en">Busan Grand Prize · Team Lead</span>
               </div>
-            </div>
-            <h3 class="card-title">
-              <span data-i18n="ko">데이터센터 SMR 증설 반대 정량 분석 &amp; AI 의료진단 신뢰성·편향 대응</span>
-              <span data-i18n="en">Quantitative Counter-Analysis on Data-Center SMRs &amp; Clinical AI Fairness</span>
-            </h3>
-            <p class="card-sub-en" data-i18n="sub-en">Energy-Thermal Modeling (Renewables + BESS + Microalgae Bio-Loop) &amp; Medical AI Bias Mitigation</p>
-            <p class="card-desc" data-i18n="ko">
-              교내 논제에서는 IAEA 2024 공정률과 Google 109 MW 기준 Xe-100 결합 폐열(272.5 MW, 재생에너지 대비 2.5배 → 수온 +6.5 °C·용존산소 −11.9%)을 정량 산출해 재생에너지+BESS 및 액침냉각·미세조류 CO₂ 포집 대안을 논증했습니다.
-              부산시 본선에서는 ISIC 피부암 데이터셋의 인종 편향(사망률 3.75배 격차)과 의료 AI 효용을 대비하고 신뢰성·공정성 확보 방안을 제안했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Modeled SMR thermal discharge against 2030 AI data-center power growth (272.5 MW waste heat, −11.9% dissolved oxygen vs. renewables) to advocate Renewables + BESS + immersion cooling with microalgae CO₂ capture; in the Busan round, analyzed clinical AI efficacy against ISIC skin-cancer demographic bias (3.75× mortality disparity) and proposed technical/policy safeguards.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">272.5 MW Thermal Model</span>
-              <span class="metric-pill">USGS Weiss DO −11.9%</span>
-              <span class="metric-pill">Clinical AI Fairness Policy</span>
-            </div>
-          </article>
-
-          <!-- 1.5 National R&E GaitFusion -->
-          <article class="card card-featured accent-green">
-            <div class="card-top">
-              <span class="badge green"><span data-i18n="ko">🏅 전국 본선 진출 · 결과 대기중 (National Finalist)</span><span data-i18n="en">🏅 National Finalist · Results Pending</span></span>
-              <div class="card-meta">
-                <span>2026.03–12</span>
-                <span>·</span>
-                <span data-i18n="ko">2026 전국 과학영재 창의연구(R&amp;E) 정보1B (1저자/팀원)</span>
-                <span data-i18n="en">2026 National Science Gifted R&amp;E — CS/AI Team 1B (First Author)</span>
-              </div>
-            </div>
-            <h3 class="card-title">
-              <span data-i18n="ko">UWB·IMU 융합 기반 일상 보행 측정 및 분석 시스템 개발 (GaitFusion)</span>
-              <span data-i18n="en">Daily Gait Measurement &amp; Clinical Analysis via UWB–IMU Sensor Fusion</span>
-            </h3>
-            <p class="card-sub-en" data-i18n="sub-en">Custom ESP32-S3/DW3000 Hardware · Shin-Normal ±60° NLOS Fusion · 52-Paper Verified RAG Pipeline</p>
-            <p class="card-desc" data-i18n="ko">
-              발목 착용 UWB의 지속적 신체 가림(persistent NLOS)으로 기존 비대칭 게이팅이 공중으로 발산하는 문제를 해결하기 위해, 자체 발목 태그·앵커 하드웨어(99.5 Hz)부터
-              IMU 정강이 법선 기반 ±60° 상한 제약 융합 알고리즘(<strong>GaitFusion</strong>), 무손실 수집 서버, 52편 보행 논문 기반 서버 검증형 임상 RAG 리포트까지 전 과정을 구축했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Built an end-to-end daily gait monitoring system tackling persistent body-occluded NLOS on ankle-worn UWB: custom 99.5 Hz ESP32-S3/DW3000/MPU6050 hardware, shin-orientation ±60° upper-bound constraint fusion (ES-EKF + ZUPT + RTS), lossless PostgreSQL archival server, and a 52-paper RAG clinical report pipeline with server-side hallucination checks.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">99.5 Hz · 0 / 14,636 Drops</span>
-              <span class="metric-pill">Real Walk 56.0 m vs 56.1 m</span>
-              <span class="metric-pill">183-Subj MoCap 5.2 / 8.8 cm</span>
-              <span class="metric-pill">Stride Err 1.3 cm</span>
-              <span class="metric-pill">RAG Verifier 107/108 (0 FP)</span>
-            </div>
-            <details class="tech-details">
-              <summary>
-                <span data-i18n="ko">실측·모션캡처·RAG 정량 결과 상세 보기</span>
-                <span data-i18n="en">View hardware, MoCap &amp; RAG benchmarks</span>
-              </summary>
-              <ul class="detail-list" data-i18n="ko">
-                <li><strong>하드웨어 실측</strong>: 정지 거리 표준편차 1.93 cm, 147초 보행 14,636샘플 누락 0회, 몸 반대편 실측 NLOS 0.27–1.00 m.</li>
-                <li><strong>실제 4.04 m 통로 왕복 (56.1 m)</strong>: GaitFusion 보폭 합 <strong>56.0 m (오차 0.1 m)</strong> vs 비대칭 게이팅 단독 68.8 m (3D 높이 2.0 m 발산).</li>
-                <li><strong>공개 MoCap 벤치마크 (183명: 튜닝 72 / 평가 111, 76–77% NLOS)</strong>: 위치 오차 성인 <strong>5.2 cm</strong> / 뇌졸중 <strong>8.8 cm</strong> (비대칭 게이팅 24.6/28.4 cm, IMU 단독 15.6/21.1 cm, UWB 단독 52.2/54.5 cm), 입각기 오차 0.03/0.06 s, 2× 노이즈에서도 11.0–12.9 cm 유지.</li>
-                <li><strong>RAG 리포트 검증</strong>: 질환 범주 일치 20/24명, 주입 오류 검출 107/108 (99%), 방향 모순 15/27 (56%), 오검출 0편, 인용 지지율 86% (258/300).</li>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li>참고 문헌 19편 기반 비보상적 <strong>해안 접근 지수(0–100)</strong>를 Kotlin 앱과 FastAPI 서버에 1:1 동일 구현하고, 부산 해안 11곳을 8개 5 km 격자로 분해해 지역 편향 제거.</li>
+                <li>기상청·KHOA·행안부·한국관광공사·네이버·TMap 6개 API 실데이터 기반 SSE AI 플래너, 계단 제외 배리어프리 도보 길찾기, <strong>240+ 자동 테스트</strong> 구축.</li>
               </ul>
-              <ul class="detail-list" data-i18n="en">
-                <li><strong>Hardware measurements</strong>: 1.93 cm static distance std, 0 drops across 14,636 samples (147 s), empirically measured body-side NLOS 0.27–1.00 m.</li>
-                <li><strong>Real corridor walk (56.1 m)</strong>: GaitFusion stride sum <strong>56.0 m (0.1 m error)</strong> vs. 68.8 m and 2.0 m vertical divergence for asymmetric gating alone.</li>
-                <li><strong>Public MoCap benchmark (183 subjects: 72 tune / 111 held-out, 76–77% NLOS)</strong>: Position error <strong>5.2 / 8.8 cm</strong> (healthy / stroke) vs. 24.6 / 28.4 cm (gating), 15.6 / 21.1 cm (IMU), 52.2 / 54.5 cm (UWB); stance-phase error 0.03 / 0.06 s; 11.0–12.9 cm under 2× noise.</li>
-                <li><strong>Grounded RAG verification</strong>: 20/24 disease-category agreement, 107/108 (99%) injected numerical/citation errors caught, 0 false alarms across 27 reports, 86% citation support.</li>
+              <ul class="entry-bullets" data-i18n="en">
+                <li>Implemented a 19-paper non-compensatory <strong>Coastal Access Index (0–100)</strong> identically across native Android (Jetpack Compose) and FastAPI, resolving 11 coastal spots across eight 5 km forecast grids.</li>
+                <li>Built a server-grounded SSE AI planner integrating 6 public/mapping APIs, stair-free TMap pedestrian routing, and <strong>240+ automated contract/regression tests</strong>.</li>
               </ul>
-            </details>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/uwb-firmware" target="_blank" rel="noopener noreferrer">uwb-firmware ↗</a>
-              <a class="text-link" href="https://github.com/HyperBlaze456/gaitfusion" target="_blank" rel="noopener noreferrer">gaitfusion ↗</a>
-              <a class="text-link" href="https://github.com/HyperBlaze456/uwb-health-server" target="_blank" rel="noopener noreferrer">uwb-health-server ↗</a>
+            </div>
+          </article>
+
+          <!-- CPS17 & Science Debate -->
+          <article class="entry">
+            <span class="entry-date">2026.04–08</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">하루쌤 2.0 (CPS17 은상) &amp; 부산 과학토론대회 (금상)</span>
+                  <span data-i18n="en">HaruSsaem 2.0 (CPS17 Silver) &amp; Busan Science Debate (Gold)</span>
+                </h3>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong>CPS17 (전국 은상)</strong>: AI 학습코치 10개 민원을 4대 구조 결함으로 귀납 분석 후, 신규 감지 채널 0개 원칙·환경 지표 3종 배제·연습(85–90%)/기준 문제(10–15%) 표집 분리·20% 보류 게이트 체계 설계.</li>
+                <li><strong>과학토론 (금상)</strong>: 데이터센터 SMR 폐열(272.5 MW, 용존산소 −11.9%) 정량 반박 및 재생에너지+BESS·액침냉각 대안 논증; 의료 AI 데이터 편향(ISIC 사망률 3.75× 격차) 완화 방안 제안.</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong>CPS17 (National Silver)</strong>: Diagnosed 10 AI-tutor failures into 4 structural defects; redesigned with zero new surveillance, 3 confounded signals removed, practice/benchmark sampling split, and a 20% deferral gate.</li>
+                <li><strong>Science Debate (Gold)</strong>: Modeled SMR thermal load (272.5 MW, −11.9% DO) vs. Renewables + BESS + immersion cooling; proposed bias-mitigation frameworks for clinical AI (ISIC 3.75× mortality gap).</li>
+              </ul>
             </div>
           </article>
         </div>
-      </div>
+      </section>
+
+      <!-- 3. OPEN-SOURCE & COMMUNITY (INSTRUCT.KR) -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">오픈소스 및 커뮤니티 (Instruct.kr)</span>
+          <span data-i18n="en">Open-Source &amp; Community (Instruct.kr)</span>
+        </h2>
+        <div class="entries">
+          <article class="entry">
+            <span class="entry-date">2026.04–11</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">Instruct.kr — PyTorch 스터디 리드 · 코어 빌더</span>
+                  <span data-i18n="en">Instruct.kr — PyTorch Study Lead &amp; Core Builder</span>
+                </h3>
+                <span class="entry-links">
+                  <a href="https://github.com/instructkr/nanokimi.c" target="_blank" rel="noopener noreferrer">nanokimi.c</a>
+                  <a href="https://github.com/instructkr/ml-presentation-anim" target="_blank" rel="noopener noreferrer">ml-presentation-anim</a>
+                </span>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong><code>nanokimi.c</code></strong> (18 commits, 공동 개발): Autograd·BLAS 없이 <code>libc</code>/<code>libm</code>만으로 <strong>~1,500줄 순수 C Kimi K3</strong>(KDA BPTT·Gated MLA·MoE·AttnRes) 구현 — PyTorch 162개 전 텐서 수치 동등성(<code>maxdiff 9.5e-7</code>), O(1) 디코더 <strong>26.0× 가속</strong>, KV 캐시 <strong>4.0× 절감</strong>.</li>
+                <li><strong><code>ml-presentation-anim</code></strong> (34 commits, 단독): Remotion + React Flow 기반 3Blue1Brown 스타일 인터랙티브 논문 발표 엔진 구축 및 <strong>LLM 아키텍처·추론 인프라 세미나 10회 발제</strong> (DeepSeek-V4/V4.1·Kimi K3·Engram·MiMo-V2.6·NSA).</li>
+                <li><strong>스터디 리딩</strong>: Instruct.kr PyTorch 스터디 리드 및 옵티마이저 스터디 참여.</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong><code>nanokimi.c</code></strong> (18 commits, co-authored): Pure-C Kimi K3 (~1,500 LOC, zero autograd/BLAS — KDA BPTT, Gated MLA, MoE, AttnRes) with tensor-level PyTorch parity (<code>maxdiff 9.5e-7</code> across 162 tensors), <strong>26.0× faster</strong> O(1) decoding, and <strong>4.0× smaller</strong> MLA cache.</li>
+                <li><strong><code>ml-presentation-anim</code></strong> (34 commits, solo): Built a 3Blue1Brown-style interactive presentation engine (Remotion + React Flow) and delivered <strong>10 frontier LLM &amp; serving-infra seminars</strong> (DeepSeek-V4/V4.1, Kimi K3, Engram, MiMo-V2.6, NSA).</li>
+                <li><strong>Community Leadership</strong>: Led the Instruct.kr PyTorch study group and participated in the optimizer study.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. RESEARCH & SYSTEMS -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">독립 AI/ML 연구 · 시스템 · 2027 예정 발표</span>
+          <span data-i18n="en">Independent AI/ML Research, Systems &amp; 2027 Scheduled Talks</span>
+        </h2>
+        <div class="entries">
+          <article class="entry">
+            <span class="entry-date">2026.10–27</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">CNU 연계 연구 프로젝트 — 2027년 공식 발표자 선정</span>
+                  <span data-i18n="en">CNU Collaborative Research — Selected 2027 Presenter</span>
+                </h3>
+                <span class="entry-role" data-i18n="ko">발표 예정 (2건)</span>
+                <span class="entry-role" data-i18n="en">Upcoming 2027 (2 Projects)</span>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong><code>cnu_cosmetics</code></strong>: 컬러 카드 색보정(ITA·Tsumura ICA)·비전 판독(BiSeNet·MiVOLO·FFHQ-Wrinkle·ACNE04) + IRT 등급반응모형 적응형 질문 결합 — 사진 단독 35.8% → <strong>22.9문항으로 64문항 설문과 90% 일치</strong>(28문항 96.6%).</li>
+                <li><strong><code>CNU_mmqa</code> (SemEval 2027)</strong>: 음성+이미지(<code>sqa</code>)·텍스트+이미지(<code>qa</code>) 공식 리더보드 동일 로컬 평가 하네스 구축 및 Gemma 4 모달리티 격차 분해·비전 우선 Grounding 연구.</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong><code>cnu_cosmetics</code></strong>: Combined color-card calibrated vision readers with an IRT Graded Response Model — lifting 4-letter Baumann skin-type match from 35.8% (photo-only) to <strong>90% in 22.9 questions</strong> (vs. 64 full items).</li>
+                <li><strong><code>CNU_mmqa</code> (SemEval 2027)</strong>: Built an exact leaderboard-parity local evaluation harness for speech/text+image cultural QA; researching 3-way audio/reasoning decomposition on Gemma 4.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <span class="entry-date">2026.12</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">옴니모달 잠재공간 인과 분석 (<code>omni-gap-plato</code>) &amp; LLM 동질화 (<code>homogenization-llm</code>)</span>
+                  <span data-i18n="en">Omnimodal Latent Geometry (<code>omni-gap-plato</code>) &amp; LLM Homogenization (<code>homogenization-llm</code>)</span>
+                </h3>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong><code>omni-gap-plato</code></strong>: 73회 통제 3-모달 런 + Qwen2.5-VL/Omni-3B 8-렌즈 MRI로 Full-Space CKA(<code>r=+0.055</code>)가 아닌 <strong>상위층 그래디언트 코사인(<code>r=+0.809</code>)</strong>이 Zero-Shot 다단계 전이를 지배함을 입증; 노름 고정 + V<sub>op</sub> 풀백으로 OOD <strong>60.2% → 82.4%</strong>.</li>
+                <li><strong><code>homogenization-llm</code> (ACL 2027 Track)</strong>: 5계층 다양성·내부표현 벤치마크(<code>homobench</code>, 38/38 테스트), 18개 인과 가설, 21개 정리·16개 알고리즘 및 로컬 Gemma-3/Qwen2.5-3B 3-seed 실증.</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong><code>omni-gap-plato</code></strong>: Across 73 tri-modal runs + Qwen2.5-VL/Omni-3B MRI, proved upper-layer gradient cosine (<code>r=+0.809</code>), not CKA (<code>r=+0.055</code>), governs zero-shot multi-hop transfer; locked norm + V<sub>op</sub> pullback lifts OOD <strong>60.2% → 82.4%</strong>.</li>
+                <li><strong><code>homogenization-llm</code> (ACL 2027 Track)</strong>: Built 5-tier diversity/internal-probe testbed (<code>homobench</code>, 38/38 tests), 18 causal hypotheses, 21 theorems, and 16 algorithms benchmarked on Gemma-3/Qwen2.5-3B.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <span class="entry-date">2026.03–09</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">TPU 커널 · 선형 어텐션 · RL 오라클 연구</span>
+                  <span data-i18n="en">TPU Kernels, Linear Attention &amp; Counterfactual RL Oracles</span>
+                </h3>
+                <span class="entry-links">
+                  <a href="https://github.com/HyperBlaze456/auto-jax-kernel" target="_blank" rel="noopener noreferrer">auto-jax-kernel</a>
+                  <a href="https://github.com/HyperBlaze456/kimi-gated-delta-attn" target="_blank" rel="noopener noreferrer">kimi-gda</a>
+                </span>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong><code>auto-jax-kernel</code></strong> (27 commits): DeepSeek-V4 CSA/HCA/SWA Pallas-TPU 커널 자동 최적화 하네스 (Megacore 병렬 gather-attention·blocked MXU·phi-softmax).</li>
+                <li><strong><code>kimi-gated-delta-attn</code></strong> (26 commits): Flax NNX / JAX 기반 Kimi Gated Delta Attention chunkwise 바닥 구현.</li>
+                <li><strong><code>conserving-rl</code></strong> (삼성휴먼테크 준비): MiniCPM5-2B H100 80GB 반사실 개입 오라클 파일럿(1,021건, 엔트로피 선별 한계 AUROC 0.509–0.515 실증).</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong><code>auto-jax-kernel</code></strong> (27 commits): Autoresearch Pallas-TPU kernel harness for DeepSeek-V4 CSA/HCA/SWA (megacore gather-attention, blocked MXU, phi-softmax).</li>
+                <li><strong><code>kimi-gated-delta-attn</code></strong> (26 commits): From-scratch Flax NNX / JAX Kimi GDA with chunkwise state tracing.</li>
+                <li><strong><code>conserving-rl</code></strong> (Samsung HumanTech prep): Two-seed H100 80GB counterfactual intervention pilot on MiniCPM5-2B (1,021 samples; exposed entropy-selector limits at AUROC 0.509–0.515).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <span class="entry-date">2026.03–12</span>
+            <div>
+              <div class="entry-head">
+                <h3 class="entry-title">
+                  <span data-i18n="ko">ssenrah-trivium — 통합 AI 에이전트 하네스 &amp; 인과 자가개선 런타임</span>
+                  <span data-i18n="en">ssenrah-trivium — Unified Agent Harness &amp; Causal Verification Runtime</span>
+                </h3>
+                <span class="entry-links">
+                  <a href="https://github.com/HyperBlaze456/ssenrah" target="_blank" rel="noopener noreferrer">ssenrah</a>
+                </span>
+              </div>
+              <ul class="entry-bullets" data-i18n="ko">
+                <li><strong>86K+ LOC · 1,840+ 자동 테스트 · 0-의존성 코어(<code>@ssenrah/runtime</code>)</strong>: Agy·Claude Code·Codex 통합 CLI 및 네이티브 Tauri v2 macOS 앱 구축.</li>
+                <li>물리 분리 의도 정렬(Trivium), 격리 Git Worktree 3-Mode 커밋 그래프, 0-토큰 <code>git cat-file</code> 바이트 검증, 모델별 Ochiai 귀인 기반 L5 자가개선 설계·구현.</li>
+              </ul>
+              <ul class="entry-bullets" data-i18n="en">
+                <li><strong>86K+ LOC · 1,840+ tests · 0-dep core runtime</strong> unifying Agy, Claude Code, and Codex with a native Tauri v2 macOS desktop app.</li>
+                <li>Enforces physical intent isolation (Trivium), parallel Git worktree commit graphs, 0-token byte-level verification, and model-aware Ochiai L5 causal self-improvement.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. EDUCATION, EXCHANGE & SKILLS -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">학력 · 학술 활동 · 기술 스택</span>
+          <span data-i18n="en">Education, Academic Activities &amp; Skills</span>
+        </h2>
+        <div class="ledger" style="margin-bottom: 14px;">
+          <div class="ledger-row">
+            <span class="ledger-date"><span data-i18n="ko">2026.03–현재</span><span data-i18n="en">2026.03–Now</span></span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>부산일과학고등학교</strong> <span class="ledger-note">1학년 재학</span></span>
+              <span data-i18n="en"><strong>Busan Il Science High School</strong> <span class="ledger-note">Grade 10 (Class of 2029)</span></span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>분모 없는 어휘 병렬 샘플링</strong> <span class="ledger-note">수학 단독 탐구 — Gumbel-Max 통신 4회→1회(8 B/rank) 증명 및 JAX 8가상장치 실증</span></span>
+              <span data-i18n="en"><strong>Denominator-Free Vocabulary-Parallel Sampling</strong> <span class="ledger-note">Solo Math Research — proved 4→1 all-reduce reduction via Gumbel-Max &amp; verified on 8 JAX devices</span></span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.09</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>노벨 생리의학상 수상자 Craig Mello 비공개 원탁토론</strong> <span class="ledger-note">참가 · 네이버 데이터/ML 부트캠프 수료</span></span>
+              <span data-i18n="en"><strong>Private Roundtable with Nobel Laureate Craig Mello</strong> <span class="ledger-note">Participant · Naver Data &amp; ML Bootcamp</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-list">
+          <div class="skill-row">
+            <span class="skill-key">AI / ML</span>
+            <span class="skill-val">PyTorch, JAX, Flax NNX, Pallas-TPU, ONNX Runtime, Transformers, vLLM, NumPy/SciPy, Kiwi, mDeBERTa-v3</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-key">Systems</span>
+            <span class="skill-val">Pure C (ML kernels/BPTT), C++ (ESP32-S3, DW3000 UWB, MPU6050, ESP-NOW), Rust (Tauri v2), Swift</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-key">Backend</span>
+            <span class="skill-val">Python (FastAPI, Starlette, pytest, uv), TypeScript / Node.js, PostgreSQL (pgvector), Redis, Docker, OpenTelemetry</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-key">Frontend</span>
+            <span class="skill-val">Kotlin (Jetpack Compose, Hilt, Room), Flutter (Native Widgets), React / Next.js, Remotion + React Flow, Chrome MV3</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         VIEW 2: SEMINARS & FOCUSED TECHNICAL ARCHIVE
+         ================================================================ -->
+    <section id="view-archive" class="view-panel" hidden>
+      <p class="archive-intro" data-i18n="ko">
+        메인 이력서에서 압축한 <strong>Instruct.kr 논문 세미나 10회 전체 목록</strong>, <strong>공식·예정 발표 기록</strong>, <strong>선별 연구·엔지니어링 프로젝트</strong> 아카이브입니다.
+      </p>
+      <p class="archive-intro" data-i18n="en">
+        Detailed supplementary archive covering all <strong>10 Instruct.kr LLM/infra paper seminars</strong>, <strong>official &amp; upcoming talks</strong>, and <strong>selected research/engineering builds</strong> omitted from the 2-page resume.
+      </p>
+
+      <!-- A. Instruct.kr 10 Seminars -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">Instruct.kr LLM 아키텍처 · 추론 인프라 세미나 (10회)</span>
+          <span data-i18n="en">Instruct.kr LLM Architecture &amp; Serving Seminars (10 Talks)</span>
+        </h2>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11.01</span>
+            <div class="ledger-main">
+              <strong>DeepSeek V4.1 Flash · DeepInfer</strong> —
+              <span data-i18n="ko">Prefill/Decode 분리, KV 이동 경로, DP/EP 스케줄링 및 전문가 부하 분산</span>
+              <span data-i18n="en">Disaggregated Prefill/Decode, KV transfer paths, DP/EP scheduling &amp; expert load balancing</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.10.04</span>
+            <div class="ledger-main">
+              <strong>MiMo-V2.6: RL Scaling Infrastructure</strong> —
+              <span data-i18n="ko">Partial Rollout, Dynamic Sampling, TransferQueue 등 25K-seq RL 인프라</span>
+              <span data-i18n="en">Partial rollout, dynamic sampling, TransferQueue &amp; 25K-sequence RL batching</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.09.27</span>
+            <div class="ledger-main">
+              <strong>MiMo-V2.6: Optimizers &amp; RL Objectives</strong> —
+              <span data-i18n="ko">AdamW→Muown 전환, GRS/GAR 그룹 채점, 행동 페널티, MOPD2</span>
+              <span data-i18n="en">AdamW-to-Muown transition, GRS/GAR groupwise grading, behavior penalties, MOPD2</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.09.20</span>
+            <div class="ledger-main">
+              <strong>Engram (arXiv 2601.07372)</strong> —
+              <span data-i18n="ko">해시 조회 기반 조건부 메모리, 게이팅, 호스트 메모리 및 Sinkhorn 균형 학습</span>
+              <span data-i18n="en">Hash-lookup conditional memory, gating, host-memory hierarchy &amp; Sinkhorn-balanced training</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.09.13</span>
+            <div class="ledger-main">
+              <strong>DeepSeek-V4.1-Flash KV-Cache Compression</strong> —
+              <span data-i18n="ko">CED, CSA2 압축·인덱서·층간 재사용, FP4 KV, SWA Bounded Replay</span>
+              <span data-i18n="en">CED, CSA2 compression/indexer/cross-layer reuse, FP4 main KV &amp; SWA bounded replay</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08.12</span>
+            <div class="ledger-main">
+              <strong>Kimi K3 Infra — QB · MoonEP · Prefix Cache</strong> —
+              <span data-i18n="ko">Quantile Balancing 쌍대 유도, EP 디스패치, KDA Prefix Cache vs SGLang Radix</span>
+              <span data-i18n="en">Quantile Balancing dual derivation, EP dispatch, KDA prefix cache vs. SGLang Radix</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08.12</span>
+            <div class="ledger-main">
+              <strong>Kimi K3 Architecture</strong> —
+              <span data-i18n="ko">KDA(Delta Rule &amp; Chunkwise), Gated MLA, AttnRes, LatentMoE, Per-Head Muon</span>
+              <span data-i18n="en">KDA (Delta Rule &amp; Chunkwise), Gated MLA, AttnRes, LatentMoE, Per-Head Muon</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08.05</span>
+            <div class="ledger-main">
+              <strong>Mixture of Experts Deep-Dive</strong> —
+              <span data-i18n="ko">Attention · Router · Tensor Parallel · Live 3D Tensor Playground</span>
+              <span data-i18n="en">Attention · Router · Tensor Parallel · Live 3D Tensor Playground</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.06</span>
+            <div class="ledger-main">
+              <strong>DeepSeek-V4 Training Infra</strong> —
+              <span data-i18n="ko">Wave-based Fine-grained EP, MegaMoE2, Full-overlap 통신비(C/B ≤ 2d)</span>
+              <span data-i18n="en">Wave-based Fine-Grained EP, MegaMoE2, full-overlap compute/comm ratio (C/B ≤ 2d)</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.04</span>
+            <div class="ledger-main">
+              <strong>Native-Sparse Attention (NSA)</strong> —
+              <span data-i18n="ko">토큰 압축·선택·SWA 3경로, Triton 커널, 64k 9×/6× 속도향상 분석</span>
+              <span data-i18n="en">3-path compression/selection/SWA, Triton kernels &amp; 9×/6× speedup analysis at 64k</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- B. Official & Upcoming Presentations -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">공식 발표 · 2027 예정 발표</span>
+          <span data-i18n="en">Official &amp; Upcoming Presentations</span>
+        </h2>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-date">2027</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>CNU 연계 연구 공식 발표 (발표자 선정)</strong> — <code>cnu_cosmetics</code> 적응형 IRT 피부유형 분석 &amp; <code>CNU_mmqa</code> (SemEval 2027)</span>
+              <span data-i18n="en"><strong>CNU Official Research Presentations (Scheduled Presenter)</strong> — <code>cnu_cosmetics</code> &amp; <code>CNU_mmqa</code> (SemEval 2027)</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.12</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>AI 조련기 — <code>ssenrah-trivium</code> 임팩트 피치</strong> — 11슬라이드 인터랙티브 웹 프레젠테이션</span>
+              <span data-i18n="en"><strong>AI Tamer — <code>ssenrah-trivium</code> Impact Pitch</strong> — 11-slide interactive web deck</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11–12</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>2026 전국 R&amp;E 정보1B 중간발표 &amp; 최종 A0 포스터 발표</strong> — UWB·IMU GaitFusion</span>
+              <span data-i18n="en"><strong>2026 National R&amp;E Team 1B Midterm &amp; Final A0 Poster Presentation</strong> — UWB–IMU GaitFusion</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>2026 AI 동행 데모데이 전국 본선 부스 발표·시연 (장관상)</strong> — TOPA A0 포스터 &amp; 실시간 OTel 관제 시연</span>
+              <span data-i18n="en"><strong>2026 National AI Donghaeng Demo Day Booth Pitch (Minister's Award)</strong> — TOPA A0 poster &amp; live OTel demo</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.11</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>창의디자인활동(정보B) 연구계획 발표</strong> — 희소 Gold 환경에서의 언어모델 재귀적 자기개선(RSI)</span>
+              <span data-i18n="en"><strong>Creative Design Research Plan Talk</strong> — Recursive Self-Improvement of LLMs from Sparse Gold</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08–10</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>사제동행 2026 본선 피치 (최우수상) &amp; 랄프톤 3기 발표</strong> — 모두바다 · MOA 라이브 시연</span>
+              <span data-i18n="en"><strong>2026 Busan Grand Prize Pitch &amp; Ralphthon 3 Demo</strong> — ModuBada &amp; MOA live demos</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Additional Selected Research & Engineering -->
+      <section class="cv-section">
+        <h2 class="cv-section-title">
+          <span data-i18n="ko">추가 선별 연구 및 엔지니어링</span>
+          <span data-i18n="en">Additional Selected Research &amp; Engineering</span>
+        </h2>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-date">2026.09–10</span>
+            <div class="ledger-main">
+              <strong>MOA (<a href="https://github.com/HyperBlaze456/ralphton-3" target="_blank" rel="noopener noreferrer">ralphton-3</a>)</strong> —
+              <span data-i18n="ko">랄프톤 3기 해커톤 출품(67 commits). Flutter + Android/iOS 네이티브 잠금화면 위젯 + FastAPI/EC2 배포</span>
+              <span data-i18n="en">Ralphthon 3 hackathon build (67 commits): Flutter + native Android/iOS lock-screen widgets + FastAPI/EC2</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.08–11</span>
+            <div class="ledger-main">
+              <strong>sparse_rsi</strong> —
+              <span data-i18n="ko">창의디자인활동 정보B 팀장(50 commits). 희소 시연 기반 3역할 RSI 설계 및 특권 정보 누출 가드 구현</span>
+              <span data-i18n="en">Creative Design CS Lead (50 commits): 3-role sparse-demonstration RSI architecture with leak guards</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.07–08</span>
+            <div class="ledger-main">
+              <strong><a href="https://github.com/HyperBlaze456/creative-writing-rl-policy-report" target="_blank" rel="noopener noreferrer">cwrl</a> &amp; <a href="https://github.com/HyperBlaze456/model_dim_research" target="_blank" rel="noopener noreferrer">model_dim_research</a></strong> —
+              <span data-i18n="ko">Self-Contrastive Direction Extraction 사후학습 설계(Gemma 4 31B) 및 잠재 차원 해리 실험 하네스</span>
+              <span data-i18n="en">Self-contrastive direction extraction post-training (Gemma 4 31B) &amp; latent-dimension dissociation harness</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.12</span>
+            <div class="ledger-main">
+              <strong><a href="https://github.com/HyperBlaze456/math-note" target="_blank" rel="noopener noreferrer">MathNote</a> &amp; <a href="https://github.com/HyperBlaze456/death-academy-backend" target="_blank" rel="noopener noreferrer">Death Academy</a></strong> —
+              <span data-i18n="ko">저전력 iPadOS Apple Pencil 벡터 잉크 노트(Swift, 40 commits) / 풀스택 AI 내신 플랫폼(FastAPI·Next.js·pgvector·Caddy, 158 commits)</span>
+              <span data-i18n="en">Low-power Swift/iPadOS Apple Pencil vector ink app (40 commits) &amp; full-stack AI study platform (158 commits)</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.06–12</span>
+            <div class="ledger-main">
+              <strong><a href="https://github.com/HyperBlaze456/circuit-rl" target="_blank" rel="noopener noreferrer">circuit-rl</a> (MNA) &amp; Redis 2 Py</strong> —
+              <span data-i18n="ko">Modified Nodal Analysis 직류 회로 해석기+Buck RL 환경 / 자료구조 직접 구현 벤치마크(10만 건 LRU 3,000× 향상)</span>
+              <span data-i18n="en">MNA DC circuit solver + buck-converter RL env / from-scratch data-structure benchmark (3,000× LRU speedup)</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-date">2026.05–10</span>
+            <div class="ledger-main">
+              <span data-i18n="ko"><strong>국외현장체험학습 진로탐구</strong> — MIT CSAIL(Recursive LMs), Harvard Kempner(양자화·해석가능성), Princeton PLI(Mamba 3·GPU 클러스터) 사전 연구</span>
+              <span data-i18n="en"><strong>Overseas Research Field Study</strong> — MIT CSAIL (Recursive LMs), Harvard Kempner (Quantization/Interpretability), Princeton PLI (Mamba 3/Clusters)</span>
+            </div>
+          </div>
+        </div>
+      </section>
     </section>
 
-    <!-- SECTION 2: INSTRUCT.KR -->
-    <section id="instructkr" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">02 · OPEN-SOURCE &amp; ML COMMUNITY</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">Instruct.kr 오픈소스 · 스터디 리드 · 논문 세미나</span>
-              <span data-i18n="en">Instruct.kr Open-Source, Study Lead &amp; Paper Seminars</span>
-            </h2>
-            <p class="section-subtitle" data-i18n="sub-en">PyTorch Study Lead · Pure-C Frontier Model Implementation · Interactive Paper Animation Engine</p>
-          </div>
-        </div>
-
-        <div class="callout">
-          <div>
-            <h3 class="callout-title" data-i18n="ko">Instruct.kr PyTorch 스터디 리드 · 옵티마이저 스터디 참여 · 프런티어 LLM 구현 및 주간 발제</h3>
-            <h3 class="callout-title" data-i18n="en">PyTorch Study Lead · Optimizer Study · Frontier LLM Implementation &amp; Weekly Seminars</h3>
-            <p class="callout-desc" data-i18n="ko">
-              프런티어 언어모델의 수식과 분산 추론 인프라를 읽는 데 그치지 않고 순수 C로 직접 역전파까지 구현하고,
-              3Blue1Brown 칠판 스타일의 인터랙티브 애니메이션 엔진을 구축해 10차례 논문 세미나를 발제했습니다.
-            </p>
-            <p class="callout-desc" data-i18n="en">
-              Rather than merely reading frontier LLM papers, implemented full forward/backward passes in pure C and built an interactive 3Blue1Brown-style animation explorer to deliver 10 technical seminars.
-            </p>
-          </div>
-          <a class="btn" href="https://github.com/instructkr" target="_blank" rel="noopener noreferrer">github.com/instructkr ↗</a>
-        </div>
-
-        <div class="grid-2">
-          <!-- nanokimi.c -->
-          <article class="card card-featured accent-blue">
-            <div class="card-top">
-              <span class="badge blue">Pure C · Zero Autograd/BLAS</span>
-              <div class="card-meta"><span>2026.08</span><span>·</span><span>18 commits</span></div>
-            </div>
-            <h3 class="card-title">nanokimi.c</h3>
-            <p class="card-sub-en" data-i18n="sub-en">~1,500 LOC Pure-C Implementation of Kimi K3 (KDA + Gated MLA + MoE + AttnRes)</p>
-            <p class="card-desc" data-i18n="ko">
-              <code>llm.c</code> 방식으로 외부 라이브러리 없이 <code>libc</code>/<code>libm</code>만으로 Kimi K3(404,780 params, 162 tensors)의
-              KDA BPTT·저랭크 Gated MLA·SwiGLU/SiTU-GLU MoE·AttnRes 순전파/역전파 및 O(1) 증분 디코더를 구현.
-              PyTorch autograd와 텐서 단위 수치 동등성, 유한차분, 체크포인트 <code>memcmp</code> 일치, 데이터 병렬 그래디언트 동등성을 검증했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Built Kimi K3 (~1,500 LOC, 404,780 params, 162 tensors) in pure C using only libc/libm: KDA BPTT, low-rank Gated MLA, SwiGLU/SiTU-GLU MoE, AttnRes, and an O(1) incremental decoder—verified tensor-by-tensor against PyTorch autograd, central finite differences, memcmp checkpoint resume, and data-parallel gradient parity.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">logits maxdiff 9.5e-7</span>
-              <span class="metric-pill">26.0× O(1) Decode</span>
-              <span class="metric-pill">4.0× Smaller KV Cache</span>
-            </div>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/instructkr/nanokimi.c" target="_blank" rel="noopener noreferrer">instructkr/nanokimi.c ↗</a>
-            </div>
-          </article>
-
-          <!-- ml-presentation-anim -->
-          <article class="card card-featured accent-blue">
-            <div class="card-top">
-              <span class="badge blue">Remotion · React Flow · TypeScript</span>
-              <div class="card-meta"><span>2026.08–11</span><span>·</span><span>34 commits</span></div>
-            </div>
-            <h3 class="card-title">ml-presentation-anim</h3>
-            <p class="card-sub-en" data-i18n="sub-en">3Blue1Brown-Style Interactive Blackboard Engine for Weekly LLM Paper Talks</p>
-            <p class="card-desc" data-i18n="ko">
-              아키텍처 다이어그램을 홈 화면으로 두고 각 모듈을 클릭하면 수식 변환·데이터 흐름·GPU 랭크별 DP/EP 스케줄링이 단계별 애니메이션으로 재생되는
-              인터랙티브 논문 발표 시스템을 단독 구축. 단일 매니페스트로 라이브 발표(Vite)와 MP4 렌더링(Remotion)을 통합했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Solo-engineered an interactive blackboard presentation system (Remotion + React Flow + Vite) where clicking any module on an architecture map plays step-animated mathematical and GPU-rank scheduling walkthroughs, unifying live presentation and video export from a single manifest.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">8 Interactive Animated Decks</span>
-              <span class="metric-pill">+ 2 Standalone Paper Talks</span>
-              <span class="metric-pill">100% Solo Authored</span>
-            </div>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/instructkr/ml-presentation-anim" target="_blank" rel="noopener noreferrer">instructkr/ml-presentation-anim ↗</a>
-            </div>
-          </article>
-        </div>
-
-        <!-- 10 Seminars List -->
-        <div class="seminar-box">
-          <div class="seminar-head">
-            <h3>
-              <span data-i18n="ko">LLM 아키텍처 · 추론 인프라 논문 세미나 발제 목록 (총 10회)</span>
-              <span data-i18n="en">Delivered LLM Architecture &amp; Systems Seminars (10 Talks)</span>
-            </h3>
-            <span class="badge">2026.04 – 2026.11</span>
-          </div>
-          <div class="seminar-grid">
-            <div class="seminar-item">
-              <span class="seminar-date">2026.11.01</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">DeepSeek V4.1 Flash · DeepInfer 추론 구조</span>
-                <span class="seminar-name" data-i18n="en">DeepSeek V4.1 Flash · DeepInfer Serving Architecture</span>
-                <span class="seminar-note" data-i18n="ko">Prefill/Decode 분리, KV 이동 경로, DP/EP 스케줄링 &amp; 전문가 부하 분산</span>
-                <span class="seminar-note" data-i18n="en">Disaggregated Prefill/Decode, KV transfer paths, DP/EP scheduling &amp; expert load balancing</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.10.04</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">MiMo-V2.6: RL을 키우는 법</span>
-                <span class="seminar-name" data-i18n="en">MiMo-V2.6: Scaling RL Infrastructure</span>
-                <span class="seminar-note" data-i18n="ko">Partial Rollout, Dynamic Sampling, TransferQueue 등 25K-seq RL 인프라</span>
-                <span class="seminar-note" data-i18n="en">Partial rollout, dynamic sampling, TransferQueue &amp; 25K-sequence RL batching</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.09.27</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">MiMo-V2.6 학습: 옵티마이저와 RL 목적함수</span>
-                <span class="seminar-name" data-i18n="en">MiMo-V2.6 Training: Optimizers &amp; RL Objectives</span>
-                <span class="seminar-note" data-i18n="ko">AdamW→Muown 전환, GRS/GAR 그룹 채점, 행동 페널티, MOPD2</span>
-                <span class="seminar-note" data-i18n="en">AdamW-to-Muown transition, GRS/GAR groupwise grading, behavior penalties, MOPD2</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.09.20</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">Engram: 조회로 만드는 조건부 메모리</span>
-                <span class="seminar-name" data-i18n="en">Engram: Conditional Memory via Lookup</span>
-                <span class="seminar-note" data-i18n="ko">arXiv 2601.07372 해시 조회·게이팅·호스트 메모리 &amp; Sinkhorn 학습</span>
-                <span class="seminar-note" data-i18n="en">arXiv 2601.07372 hash retrieval, gating, host-memory design &amp; Sinkhorn-balanced training</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.09.13</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">DeepSeek-V4.1-Flash KV 캐시 압축</span>
-                <span class="seminar-name" data-i18n="en">DeepSeek-V4.1-Flash KV-Cache Compression</span>
-                <span class="seminar-note" data-i18n="ko">CED, CSA2 압축·인덱서·층간 재사용, FP4 KV, SWA Bounded Replay</span>
-                <span class="seminar-note" data-i18n="en">CED, CSA2 compression/indexer/cross-layer reuse, FP4 main KV &amp; SWA bounded replay</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.08.12</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">Kimi K3 심화 — QB · MoonEP · Prefix Cache</span>
-                <span class="seminar-name" data-i18n="en">Kimi K3 Deep-Dive — QB · MoonEP · Prefix Cache</span>
-                <span class="seminar-note" data-i18n="ko">Quantile Balancing 쌍대 유도, EP 디스패치, KDA Cache vs SGLang Radix</span>
-                <span class="seminar-note" data-i18n="en">Quantile Balancing dual derivation, EP dispatch, KDA prefix cache vs. SGLang Radix</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.08.12</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">Kimi K3 아키텍처</span>
-                <span class="seminar-name" data-i18n="en">Kimi K3 Architecture</span>
-                <span class="seminar-note">KDA (Delta Rule &amp; Chunkwise), Gated MLA, AttnRes, LatentMoE, Per-Head Muon</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.08.05</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">Mixture of Experts 해부</span>
-                <span class="seminar-name" data-i18n="en">Dissecting Mixture of Experts</span>
-                <span class="seminar-note">Attention · Router · Tensor Parallel · Live 3D Tensor Playground</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.06</span>
-              <div>
-                <span class="seminar-name" data-i18n="ko">DeepSeek-V4 학습 인프라 — Fine-grained EP &amp; MegaMoE2</span>
-                <span class="seminar-name" data-i18n="en">DeepSeek-V4 Training Infra — Fine-Grained EP &amp; MegaMoE2</span>
-                <span class="seminar-note" data-i18n="ko">Wave-based EP, Full-overlap 통신비(C/B ≤ 2d), 전력·Pull 프리미티브</span>
-                <span class="seminar-note" data-i18n="en">Wave-based EP scheduling, full-overlap ratio (C/B ≤ 2d), power budget &amp; pull primitives</span>
-              </div>
-            </div>
-            <div class="seminar-item">
-              <span class="seminar-date">2026.04</span>
-              <div>
-                <span class="seminar-name">Native-Sparse Attention (NSA)</span>
-                <span class="seminar-note" data-i18n="ko">토큰 압축·선택·SWA 3경로, Triton 커널, 64k 9×/6× 속도향상</span>
-                <span class="seminar-note" data-i18n="en">3-path compression/selection/SWA, Triton kernels &amp; 9×/6× speedup at 64k context</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: RESEARCH, HACKATHONS & UPCOMING 2027 TALKS -->
-    <section id="research" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">03 · INDEPENDENT RESEARCH &amp; UPCOMING PRESENTATIONS</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">독립 AI/ML 연구 · 해커톤 · 2027 발표 예정</span>
-              <span data-i18n="en">Independent AI/ML Research, Hackathons &amp; 2027 Scheduled Talks</span>
-            </h2>
-            <p class="section-subtitle" data-i18n="sub-en">LLM Diversity, Omnimodal Latent Geometry, TPU Kernels, RL Oracles &amp; University Collaborations</p>
-          </div>
-        </div>
-
-        <!-- Upcoming 2027 CNU Presentations Highlight -->
-        <div class="upcoming-bar">
-          <div>
-            <span class="badge violet" style="margin-bottom:8px;"><span data-i18n="ko">🎤 2027년 발표자 선정 · Scheduled Presenter in 2027</span><span data-i18n="en">🎤 Selected 2027 Presenter</span></span>
-            <h3 class="callout-title" data-i18n="ko">CNU 연계 연구 프로젝트 2건 — 2027년 공식 발표 예정</h3>
-            <h3 class="callout-title" data-i18n="en">Two CNU Collaborative Research Projects — Scheduled 2027 Presentations</h3>
-            <p class="callout-desc" data-i18n="ko">
-              <strong>① 사진+적응형 IRT 피부 유형 분석 (<code>cnu_cosmetics</code>)</strong>: 컬러 카드 색보정(ITA·멜라닌 지수·Tsumura ICA) + 얼굴 파싱(BiSeNet)·주름/여드름/외견나이 판독 + IRT 등급반응모형 결합. 시뮬레이션 기준 사진 단독 35.8% → <strong>22.9문항으로 64문항 설문과 90% 일치</strong>(28문항 96.6%).<br />
-              <strong>② MMCultureQA (<code>CNU_mmqa</code> · SemEval 2027)</strong>: 음성+이미지(<code>sqa</code>)·텍스트+이미지(<code>qa</code>) 공식 리더보드 동일 조건 로컬 평가 하네스 구축 완료. Gemma 4 기반 3-Way 청각/추론 격차 분해 및 비전 우선 Grounding 연구 추진 중.
-            </p>
-            <p class="callout-desc" data-i18n="en">
-              <strong>① Photo + Adaptive IRT Skin-Type Analyzer (<code>cnu_cosmetics</code>)</strong>: Combines color-card calibration (ITA, Melanin Index, Tsumura ICA), facial parsing/wrinkle/acne/age readers, and an IRT Graded Response Model—raising 4-letter Baumann accuracy from 35.8% (photo-only) to 90% in 22.9 questions (96.6% in 28 vs. 64 full items).<br />
-              <strong>② MMCultureQA (<code>CNU_mmqa</code> · SemEval 2027)</strong>: Built an exact leaderboard-parity local evaluation harness for speech+image (<code>sqa</code>) and text+image (<code>qa</code>) cultural QA; investigating 3-way audio/reasoning gap decomposition and vision-first grounding on Gemma 4.
-            </p>
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <!-- homogenization-llm -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge violet">ACL 2027 Special Theme Track</span>
-              <div class="card-meta"><span>2026.12</span><span>·</span><span>13 commits</span></div>
-            </div>
-            <h3 class="card-title">homogenization-llm (homobench)</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Homogenization &amp; Knowledge Collapse in Late-2026 LLMs</p>
-            <p class="card-desc" data-i18n="ko">
-              ACL 2027 특별 테마 4개 주제를 다루는 5계층 다양성·내부표현 진단 벤치마크(<code>homobench</code>)와 완화 라이브러리 구축.
-              18개 인과 가설, 3개 축(증류·정렬·추론 메타다이내믹스) 21개 형식 정리·16개 알고리즘을 도출하고 로컬 Gemma-3 / Qwen2.5-3B 3-seed 벤치마크를 수행했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Built a 5-tier diversity and internal-probe testbed (<code>homobench</code>), 18 critic-hardened causal hypotheses, 21 formal theorems, 16 algorithms, and a 3-pillar mitigation library verified on local Gemma-3 and Qwen2.5-3B models.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">38/38 Pytest Passing</span>
-              <span class="metric-pill">21 Theorems · 16 Algorithms</span>
-              <span class="metric-pill">5-Tier Probes + NLI</span>
-            </div>
-          </article>
-
-          <!-- omni-gap-plato -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge violet">Omnimodal Mechanistic Study</span>
-              <div class="card-meta"><span>2026.12</span><span>·</span><span>73 Runs + MRI</span></div>
-            </div>
-            <h3 class="card-title">omni-gap-plato</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Identifying &amp; Aligning the Operating Latent Space in Omnimodal Reasoning</p>
-            <p class="card-desc" data-i18n="ko">
-              73회 통제 3-모달 학습 런(초기 19런 + 3-seed 원자적 어블레이션 54런)과 실제 Qwen2.5-VL/Omni-3B 8-렌즈 MRI를 통해,
-              Full-Space CKA(r=+0.055)가 아닌 <strong>상위층 쌍대 그래디언트 코사인(r=+0.809)</strong>이 Zero-Shot 다단계 전이를 지배함을 규명.
-              Unit-RMS 노름 고정 + Jacobian V<sub>op</sub> 풀백 정렬로 OOD 다단계 평균을 60.2% → 82.4%로 끌어올렸습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Across 73 controlled tri-modal runs plus real Qwen2.5-VL/Omni-3B 8-lens MRI, proved that upper-layer gradient cosine (r=+0.809), not Full-Space CKA (r=+0.055), governs zero-shot multi-hop transfer—lifting OOD multi-hop from 60.2% to 82.4% via locked unit-RMS norm and Jacobian V<sub>op</sub> pullback.
-            </p>
-            <div class="pill-row">
-              <span class="metric-pill">GradCos r=+0.809 vs CKA 0.055</span>
-              <span class="metric-pill">OOD 60.2% → 82.4%</span>
-            </div>
-          </article>
-
-          <!-- auto-jax-kernel -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge blue">JAX · Pallas-TPU Kernels</span>
-              <div class="card-meta"><span>2026.06</span><span>·</span><span>27 commits</span></div>
-            </div>
-            <h3 class="card-title">auto-jax-kernel</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Autoresearch Harness for DeepSeek-V4 Hybrid Attention Pallas-TPU Kernels</p>
-            <p class="card-desc" data-i18n="ko">
-              DeepSeek-V4의 CSA / HCA / SWA 하이브리드 어텐션을 위한 Pallas-TPU 커널 자동 최적화 하네스.
-              Eager-JAX 오라클 대비 정확성·지연·MFU를 자동 검증하며 Megacore 병렬 gather-attention, blocked MXU 게이팅, phi-softmax, nope/rope 분할 contraction을 구현했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Autoresearch-style Pallas-TPU kernel optimization harness for DeepSeek-V4 CSA/HCA/SWA attention, implementing megacore-parallel gather-attention, blocked MXU gating, and phi-softmax verified against an eager-JAX oracle.
-            </p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/auto-jax-kernel" target="_blank" rel="noopener noreferrer">HyperBlaze456/auto-jax-kernel ↗</a>
-            </div>
-          </article>
-
-          <!-- kimi-gated-delta-attn -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge blue">Flax NNX · JAX</span>
-              <div class="card-meta"><span>2026.03</span><span>·</span><span>26 commits</span></div>
-            </div>
-            <h3 class="card-title">kimi-gated-delta-attn</h3>
-            <p class="card-sub-en" data-i18n="sub-en">From-Scratch Flax NNX / JAX Implementation &amp; Chunkwise Trace of Kimi KDA</p>
-            <p class="card-desc" data-i18n="ko">
-              Kimi Gated Delta Attention(KDA)과 선형 어텐션의 chunkwise 상태 전이를 PyTorch 레퍼런스 대비 추적 검증하며 Flax NNX / JAX로 바닥부터 구현했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              From-scratch Flax NNX / JAX implementation of Kimi Gated Delta Attention with step-by-step chunkwise state tracing verified against a PyTorch reference.
-            </p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/kimi-gated-delta-attn" target="_blank" rel="noopener noreferrer">HyperBlaze456/kimi-gated-delta-attn ↗</a>
-            </div>
-          </article>
-
-          <!-- conserving-rl -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge">Samsung HumanTech Prep</span>
-              <div class="card-meta"><span>2026.09</span><span>·</span><span>20 commits · H100 80GB</span></div>
-            </div>
-            <h3 class="card-title">conserving-rl (CASA EXP01)</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Lightweight Counterfactual Token-Consequence Oracle &amp; Anchored Selective RL</p>
-            <p class="card-desc" data-i18n="ko">
-              MiniCPM5-2B 대상 외부 추론 trace의 선택적 증류 + 고정 원본 앵커(dr_grpo + selective CE + forward KL).
-              H100 80GB에서 2-seed 반사실 개입 오라클 파일럿(uniform 표본 1,021건)을 수행해 엔트로피 선별의 한계(AUROC 0.509–0.515)를 실증했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Selective distillation and frozen-self anchored RL on MiniCPM5-2B. Executed two-seed counterfactual intervention pilots on H100 80GB (1,021 uniform samples), demonstrating entropy-selector limitations (AUROC 0.509–0.515) and framing a lightweight learned token-consequence oracle.
-            </p>
-          </article>
-
-          <!-- MOA (Ralphthon 3) -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge coral">Hackathon · Ralphthon 3</span>
-              <div class="card-meta"><span>2026.09–10</span><span>·</span><span data-i18n="ko">67 commits · 팀 가재도둑</span><span data-i18n="en">67 commits · Team Lead</span></div>
-            </div>
-            <h3 class="card-title">MOA — Attention Hub</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Flutter + Native Android/iOS Lock-Screen Widgets + FastAPI/EC2</p>
-            <p class="card-desc" data-i18n="ko">
-              카톡·Google Classroom·시간표에 흩어진 과학고 공지·마감을 자동 수집해 아침 요약과 D-day 반복 알림으로 통합하는 앱.
-              Android/iOS 네이티브 잠금화면 위젯, Google OAuth, AWS EC2/SSM 배포까지 해커톤 기간 내 완성했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Cross-platform Flutter attention hub consolidating scattered school announcements and deadlines from KakaoTalk, Google Classroom, and schedules—featuring native Android/iOS lock-screen widgets, Google OAuth, and AWS EC2/SSM deployment.
-            </p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/ralphton-3" target="_blank" rel="noopener noreferrer">HyperBlaze456/ralphton-3 ↗</a>
-            </div>
-          </article>
-
-          <!-- sparse_rsi -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge"><span data-i18n="ko">창의디자인활동 (정보B)</span><span data-i18n="en">Creative Design Research</span></span>
-              <div class="card-meta"><span>2026.08–11</span><span>·</span><span data-i18n="ko">50 commits · 팀장</span><span data-i18n="en">50 commits · Lead</span></div>
-            </div>
-            <h3 class="card-title">sparse_rsi</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Recursive Self-Improvement from Sparse Gold Demonstrations without Capability Loss</p>
-            <p class="card-desc" data-i18n="ko">
-              5–20개의 희소 Gold 시연에서 특권 정보 누출 없이 Proposer–Solver–Evaluator 3역할이 공진화하는 RSI 연구 설계.
-              Track 1(가설 대조 커리큘럼·RL)과 Track 2(π<sub>0</sub>/스냅샷 앵커·Replay·비회귀 제약), 누출 가드 및 CPU 추론 파이프라인을 구현했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              School Creative Design research framework for co-evolving proposer, solver, and evaluator roles from 5–20 sparse demonstrations with privileged-information leak guards, π<sub>0</sub>/snapshot anchoring, and non-regression constraints.
-            </p>
-          </article>
-
-          <!-- cwrl & model_dim_research -->
-          <article class="card">
-            <div class="card-top">
-              <span class="badge">Post-Training &amp; Representation</span>
-              <div class="card-meta"><span>2026.07–08</span><span>·</span><span>29 commits</span></div>
-            </div>
-            <h3 class="card-title">cwrl &amp; model_dim_research</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Self-Contrastive Direction Extraction &amp; Latent-Dimension Dissociation</p>
-            <p class="card-desc" data-i18n="ko">
-              Gemma 4 31B 대상 참조 텍스트를 단순 모방하지 않고 대조 방향을 추출하는 창작 사후학습 프레임워크(<code>cwrl</code>)와,
-              잠재 차원 해리 실험 하네스(<code>model_dim_research</code>)를 설계·구현했습니다.
-            </p>
-            <p class="card-desc" data-i18n="en">
-              Self-contrastive direction extraction post-training framework targeting Gemma 4 31B (<code>cwrl</code>) alongside a reproducible latent-dimension dissociation experiment harness (<code>model_dim_research</code>).
-            </p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/creative-writing-rl-policy-report" target="_blank" rel="noopener noreferrer">cwrl ↗</a>
-              <a class="text-link" href="https://github.com/HyperBlaze456/model_dim_research" target="_blank" rel="noopener noreferrer">model_dim_research ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: AGENT HARNESSES & PERSONAL ENGINEERING -->
-    <section id="engineering" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">04 · AGENT HARNESSES &amp; ENGINEERING</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">에이전트 하네스 &amp; 개인 엔지니어링 프로젝트</span>
-              <span data-i18n="en">Agent Harnesses &amp; Personal Engineering Builds</span>
-            </h2>
-            <p class="section-subtitle" data-i18n="sub-en">Runtime Verification, Full-Stack Platforms, Native Swift/Rust Apps &amp; Simulations</p>
-          </div>
-        </div>
-
-        <!-- Flagship ssenrah-trivium -->
-        <article class="card card-featured accent-violet" style="margin-bottom: 18px;">
-          <div class="card-top">
-            <span class="badge violet">Flagship Systems Build · 86K+ LOC</span>
-            <div class="card-meta"><span>2026.03–12</span><span>·</span><span>349+ commits</span></div>
-          </div>
-          <h3 class="card-title">
-            <span data-i18n="ko">AI 조련기 — ssenrah-trivium (통합 에이전트 하네스 &amp; 의도 정렬 플랫폼)</span>
-            <span data-i18n="en">ssenrah-trivium — Unified Agent Harness &amp; Causal Self-Improvement Platform</span>
-          </h3>
-          <p class="card-sub-en" data-i18n="sub-en">0-Dep TypeScript Runtime · Parallel Worktree Commit Graphs · Tauri v2 macOS App · Agy / Claude Code / Codex</p>
-          <p class="card-desc" data-i18n="ko">
-            장기 코딩 에이전트의 의도 이탈 4대 결함을 프롬프트가 아닌 런타임 코드 경계로 차단하는 통합 하네스.
-            <strong>Clarity Gate → Trivium 의도 정렬(3-Vault 물리 분리) → 병렬 Git Worktree 3-Mode(<code>code</code>/<code>shot</code>/<code>loop</code>) 커밋 그래프 → 수직 DI 권한 축소 및 0-토큰 <code>git cat-file</code> 바이트 검증 → Model-Aware L5 인과 자가개선</strong>까지 하나의 CLI와 네이티브 Tauri v2 macOS 앱으로 통합했습니다.
-          </p>
-          <p class="card-desc" data-i18n="en">
-            Enforces structural boundaries against coding-agent drift without relying on prompt nudges: 1-shot Clarity Gate, Trivium 3-vault physical intent isolation, parallel Git worktree commit graphs (<code>code</code>/<code>shot</code>/<code>loop</code> modes), monotonic Vertical DI permissions with 0-token byte-level verification, and Model-Aware L5 causal self-improvement across Agy, Claude Code, and Codex with a native Tauri v2 macOS dashboard.
-          </p>
-          <div class="pill-row">
-            <span class="metric-pill">86K+ LOC</span>
-            <span class="metric-pill">1,840+ Tests</span>
-            <span class="metric-pill">0 Runtime Deps (@ssenrah/runtime)</span>
-            <span class="metric-pill">Tauri v2 + 3 CLIs</span>
-          </div>
-          <div class="card-links">
-            <a class="text-link" href="https://github.com/HyperBlaze456/ssenrah" target="_blank" rel="noopener noreferrer">HyperBlaze456/ssenrah ↗</a>
-          </div>
-        </article>
-
-        <!-- Personal Engineering Grid -->
-        <div class="grid-3">
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.05–06</span><span>·</span><span>158 commits</span></div>
-            <h3 class="card-title">Death Academy</h3>
-            <p class="card-sub-en" data-i18n="sub-en">AI EdTech · Concept Graph &amp; Rubric Grading</p>
-            <p class="card-desc" data-i18n="ko">학생 업로드 PDF 기반 개념 그래프·FSRS 복습·4종 문제(객관/단답/주관/서술 루브릭 채점)·오답노트 자동화. FastAPI, arq, Postgres+pgvector, Redis, Next.js, Caddy TLS, Sentry, CI/CD.</p>
-            <p class="card-desc" data-i18n="en">Full-stack AI exam-prep platform with PDF concept graphs, FSRS scheduling, 4-format rubric grading, and mistake notebooks (FastAPI, Postgres+pgvector, Redis, Next.js, Caddy, Sentry, CI).</p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/death-academy-backend" target="_blank" rel="noopener noreferrer">backend ↗</a>
-              <a class="text-link" href="https://github.com/HyperBlaze456/death-academy-frontend" target="_blank" rel="noopener noreferrer">frontend ↗</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.12</span><span>·</span><span>40 commits · Swift</span></div>
-            <h3 class="card-title">MathNote</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Low-Power iPadOS Apple Pencil Vector Ink</p>
-            <p class="card-desc" data-i18n="ko">상시 120 Hz 루프 없이 필기 시에만 렌더하는 자체 벡터 잉크 엔진(만년필·붓펜·크레용·수채화, 필압/기울기/예측 터치, 탭·중첩 폴더). 발열과 배터리를 극적으로 절감한 iPadOS 네이티브 앱.</p>
-            <p class="card-desc" data-i18n="en">Native Swift/iPadOS Apple Pencil app built around an on-demand vector ink engine (no continuous 120 Hz loop) supporting pressure/tilt brush, fountain pen, crayon, watercolour, tabs, and nested folders.</p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/math-note" target="_blank" rel="noopener noreferrer">HyperBlaze456/math-note ↗</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.11–12</span><span>·</span><span>Next.js · Neon</span></div>
-            <h3 class="card-title">Nitro Regional</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Youth AI Builder Forum &amp; Branch Workbench</p>
-            <p class="card-desc" data-i18n="ko">중·고등학생 AI 빌더 커뮤니티 포럼·브랜치 맵 워크벤치·Probe Lab. Next.js App Router, Neon Postgres + Drizzle ORM, Better Auth(GitHub/Discord OAuth), Upstash Redis, GitHub Repo/Issue 연동.</p>
-            <p class="card-desc" data-i18n="en">Public forum and experiment archive for student AI builders with interactive branch maps, Probe Lab, GitHub repo/issue sync, Neon+Drizzle, Better Auth, and Upstash Redis.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.12</span><span>·</span><span>27 commits · Py/Rust/iOS</span></div>
-            <h3 class="card-title">My-VTuber</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Depth-Guided Amodal Live2D Pipeline</p>
-            <p class="card-desc" data-i18n="ko">단일 일러스트에서 단안 깊이·크로마키 마스킹·가림 그래프·Visible-Pixel Lock 아모달 인페인팅으로 Live2D 중첩 <code>.psd</code>·물리 리깅 스펙을 자동 생성하고 iPhone/iPad USB-C 실시간 트래킹까지 연결.</p>
-            <p class="card-desc" data-i18n="en">Automated depth-guided amodal layer decomposition exporting Live2D Cubism-compliant nested PSDs and pluggable physics specs, paired with a Rust/Python + USB-C iOS/iPad face-tracking runtime.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.04</span><span>·</span><span>19 commits · Py/Tauri</span></div>
-            <h3 class="card-title">Hyper-Insight-OS</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Deterministic BFS &amp; Graph-Memory OS</p>
-            <p class="card-desc" data-i18n="ko">MindSearch식 분기 탐색과 MiroFish식 엔티티·관계 그래프 메모리를 결합한 로컬 오프라인 인사이트 엔진 및 Tauri 데스크톱 앱.</p>
-            <p class="card-desc" data-i18n="en">Local offline insight engine combining MindSearch-style breadth-first branch planning with MiroFish-style entity/relation graph memory and a Tauri desktop frontend.</p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/hyper-insight-os" target="_blank" rel="noopener noreferrer">HyperBlaze456/hyper-insight-os ↗</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.12</span><span>·</span><span>311 commits · Luau</span></div>
-            <h3 class="card-title">RIFT VAULT</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Roblox 3D Game + Live GameTest Harness</p>
-            <p class="card-desc" data-i18n="ko">Rojo·Selene·StyLua·StudioMCP 워크플로 기반 3D 채광·전투·크래프팅 게임 및 Live Play Solo 인게임 자동화 테스트 브릿지(<code>GameTest</code>) 구축.</p>
-            <p class="card-desc" data-i18n="en">Roblox 3D mining/dungeon/crafting game engineered with Rojo, Selene, StyLua, StudioMCP, and an in-Studio automated gameplay verification harness (<code>GameTest</code>).</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.06</span><span>·</span><span>NumPy · Gymnasium</span></div>
-            <h3 class="card-title">circuit-rl</h3>
-            <p class="card-sub-en" data-i18n="sub-en">MNA DC Circuit Solver &amp; Buck-Converter RL</p>
-            <p class="card-desc" data-i18n="ko">그래프·인접리스트 기반 Modified Nodal Analysis(MNA) 직류 회로 자동 해석기(웹 UI 포함) 및 Buck-Converter 전압 제어용 Gymnasium 강화학습 환경.</p>
-            <p class="card-desc" data-i18n="en">Graph-based Modified Nodal Analysis (MNA) linear DC circuit solver with web frontend (validated on Wheatstone bridges) plus a Gymnasium RL environment for buck-converter voltage regulation.</p>
-            <div class="card-links">
-              <a class="text-link" href="https://github.com/HyperBlaze456/circuit-rl" target="_blank" rel="noopener noreferrer">HyperBlaze456/circuit-rl ↗</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.05</span><span>·</span><span>26 commits · R3F</span></div>
-            <h3 class="card-title">bio-diversity-interaction</h3>
-            <p class="card-sub-en" data-i18n="sub-en">3D Ecosystem Dynamics Board Simulation</p>
-            <p class="card-desc" data-i18n="ko">React Three Fiber, Three.js, Rapier 3D 물리 엔진, Zustand로 구현한 생태계 수용력·먹이사슬·강제이주 턴제 3D 시뮬레이션.</p>
-            <p class="card-desc" data-i18n="en">Interactive 3D turn-based ecosystem carrying-capacity and food-web simulator built with React Three Fiber, Rapier physics, and Zustand.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta" style="margin-bottom:8px;"><span>2026.09–12</span><span>·</span><span>Swift · Python</span></div>
-            <h3 class="card-title">SystemEQ &amp; kocr</h3>
-            <p class="card-sub-en" data-i18n="sub-en">Driverless macOS EQ · Korean + LaTeX OCR</p>
-            <p class="card-desc" data-i18n="ko">별도 드라이버 없이 macOS 14.2+ 오디오 캡처로 동작하는 메뉴바 파라메트릭 EQ(<code>SystemEQ</code>)와, Apple Vision/PaddleOCR + PP-FormulaNet 결합 한국어·LaTeX 수식 OCR 도구(<code>kocr</code>).</p>
-            <p class="card-desc" data-i18n="en">Driverless macOS 14.2+ menubar parametric EQ with AutoEQ import and per-device profiles (<code>SystemEQ</code>), plus a Korean + LaTeX math OCR CLI/Telegram bot combining Vision/PaddleOCR and PP-FormulaNet (<code>kocr</code>).</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: TALKS, INQUIRIES & EXCHANGE -->
-    <section id="talks" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">05 · PRESENTATIONS, INQUIRIES &amp; EXCHANGE</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">발표 · 교과 심화 탐구 · 학술 교류</span>
-              <span data-i18n="en">Presentations, Subject Inquiries &amp; Academic Exchange</span>
-            </h2>
-            <p class="section-subtitle" data-i18n="sub-en">Official Talks, Upcoming 2027 Presentations, Subject Posters &amp; Nobel Laureate Roundtable</p>
-          </div>
-        </div>
-
-        <div class="tab-bar" role="tablist" aria-label="Filter presentations and activities">
-          <button type="button" class="tab-btn active" data-filter="all" role="tab" aria-selected="true">
-            <span data-i18n="ko">전체</span><span data-i18n="en">All</span>
-          </button>
-          <button type="button" class="tab-btn" data-filter="official" role="tab" aria-selected="false">
-            <span data-i18n="ko">공식 발표 · 2027 예정</span><span data-i18n="en">Official &amp; 2027</span>
-          </button>
-          <button type="button" class="tab-btn" data-filter="inquiry" role="tab" aria-selected="false">
-            <span data-i18n="ko">교과 심화 탐구 (9)</span><span data-i18n="en">Subject Inquiries (9)</span>
-          </button>
-          <button type="button" class="tab-btn" data-filter="exchange" role="tab" aria-selected="false">
-            <span data-i18n="ko">학술 교류 · 리더십</span><span data-i18n="en">Exchange &amp; Leadership</span>
-          </button>
-        </div>
-
-        <div class="talk-list">
-          <!-- Official & Upcoming -->
-          <div class="talk-row" data-category="official">
-            <span class="talk-date"><span data-i18n="ko">2027 예정</span><span data-i18n="en">2027 Upcoming</span></span>
-            <span class="talk-cat" style="color:var(--violet);"><span data-i18n="ko">CNU 발표자</span><span data-i18n="en">CNU Presenter</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">CNU 연계 연구 프로젝트 공식 발표 (cnu_cosmetics · CNU_mmqa / SemEval 2027)</h3>
-              <h3 class="talk-title" data-i18n="en">CNU Collaborative Research Official Presentations (cnu_cosmetics · CNU_mmqa)</h3>
-              <p class="talk-detail" data-i18n="ko">2027년 공식 발표자 선정 — 적응형 IRT 피부유형 분석 및 멀티모달 문화 QA 연구 발표 예정</p>
-              <p class="talk-detail" data-i18n="en">Selected presenter for 2027 covering adaptive IRT skin-type analysis and SemEval 2027 multimodal cultural QA.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="official">
-            <span class="talk-date">2026.12</span>
-            <span class="talk-cat"><span data-i18n="ko">임팩트 피치</span><span data-i18n="en">Impact Pitch</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">AI 조련기 — ssenrah-trivium 아키텍처 발표</h3>
-              <h3 class="talk-title" data-i18n="en">AI Tamer — ssenrah-trivium Architecture Impact Pitch</h3>
-              <p class="talk-detail" data-i18n="ko">11슬라이드 Swiss Editorial 인터랙티브 웹 덱 (7분 20초 구성) · 의도 이탈 부검 → 4중 구조 차단 → Model-Aware L5</p>
-              <p class="talk-detail" data-i18n="en">11-slide interactive Swiss Editorial web deck covering agent drift autopsy, 4-layer structural guards, and Model-Aware L5.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="official">
-            <span class="talk-date">2026.11–12</span>
-            <span class="talk-cat" style="color:var(--green);"><span data-i18n="ko">전국 R&amp;E</span><span data-i18n="en">National R&amp;E</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">UWB·IMU 융합 기반 일상 보행 측정 및 분석 시스템 (중간발표 &amp; 최종 A0 포스터)</h3>
-              <h3 class="talk-title" data-i18n="en">UWB–IMU Daily Gait Measurement &amp; Analysis System (Midterm &amp; Final A0 Poster)</h3>
-              <p class="talk-detail" data-i18n="ko">2026 전국 과학영재 창의연구(R&amp;E) 정보1B 최종 A0 포스터 발표, 연구보고서, 중간발표 PPTX</p>
-              <p class="talk-detail" data-i18n="en">2026 National Science Gifted R&amp;E Team 1B final A0 poster presentation, full research report, and midterm slide deck.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="official">
-            <span class="talk-date">2026.11</span>
-            <span class="talk-cat" style="color:var(--gold);"><span data-i18n="ko">장관상 · 데모데이</span><span data-i18n="en">Minister's Award</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">TOPA(톺아) — 2026 AI 동행 데모데이 전국 본선 부스 발표 &amp; 시연</h3>
-              <h3 class="talk-title" data-i18n="en">TOPA — 2026 National AI Donghaeng Demo Day Booth Pitch &amp; Live Demo</h3>
-              <p class="talk-detail" data-i18n="ko">청주 오스코 Hall 3 · A0 메인 포스터, 기존 LLM 대비 비교 보조포스터, 실시간 OTel 관제 부스 시연</p>
-              <p class="talk-detail" data-i18n="en">Cheongju OSCO Hall 3 · A0 main poster, baseline comparison poster, and live OpenTelemetry step-replay demo.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="official">
-            <span class="talk-date">2026.11</span>
-            <span class="talk-cat"><span data-i18n="ko">창의디자인활동</span><span data-i18n="en">Creative Design</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">희소 Gold 환경에서 학습을 확장하는 언어모델의 재귀적 자기개선(RSI)</h3>
-              <h3 class="talk-title" data-i18n="en">Recursive Self-Improvement of LLMs from Sparse Gold Demonstrations</h3>
-              <p class="talk-detail" data-i18n="ko">정보B 연구계획 발표(11p) · STaR/Self-Rewarding/AZR/R-Zero 문헌 비교 분석 및 2-Track RSI 설계</p>
-              <p class="talk-detail" data-i18n="en">CS Track B research plan presentation (11 slides) with comparative literature survey and 2-track RSI architecture.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="official">
-            <span class="talk-date">2026.08–10</span>
-            <span class="talk-cat" style="color:var(--gold);"><span data-i18n="ko">최우수상 · 해커톤</span><span data-i18n="en">Grand Prize · Pitch</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">모두바다(사제동행 본선 피치) &amp; MOA(랄프톤 3기 발표)</h3>
-              <h3 class="talk-title" data-i18n="en">ModuBada (Busan Grand Prize Pitch) &amp; MOA (Ralphthon 3 Demo Pitch)</h3>
-              <p class="talk-detail" data-i18n="ko">안드로이드 에뮬레이터 실데이터 시연 + 핵심 프롬프트 로그 6선(모두바다) / Flutter 잠금화면 위젯 데모(MOA)</p>
-              <p class="talk-detail" data-i18n="en">Live Android emulator demo &amp; 6 core prompt logs (ModuBada) / live Flutter lock-screen widget pitch (MOA).</p>
-            </div>
-          </div>
-
-          <!-- Subject Inquiries -->
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.09–11</span>
-            <span class="talk-cat"><span data-i18n="ko">수학 (단독)</span><span data-i18n="en">Math (Solo)</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">분모 없는 어휘 병렬 샘플링 (Denominator-Free Vocabulary-Parallel Sampling)</h3>
-              <h3 class="talk-title" data-i18n="en">Denominator-Free Vocabulary-Parallel Sampling (Formal Proofs + JAX)</h3>
-              <p class="talk-detail" data-i18n="ko">128,256 어휘 분산 디코딩에서 Gumbel-Max 섭동+int64 패킹으로 통신 4회(20 B)→1회(8 B), Top-k=50 102회→1회 축소를 보조정리 2·정리 3으로 증명 및 JAX 8가상장치 실증(A0 포스터·해설 HTML)</p>
-              <p class="talk-detail" data-i18n="en">Proved collective communication reduction (4→1 for top-1; 102→1 for k=50; 20 B→8 B/rank) via Gumbel-Max + int64 packing and verified across 8 virtual JAX devices (A0 poster + interactive explainer).</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.12</span>
-            <span class="talk-cat"><span data-i18n="ko">정보 2학기</span><span data-i18n="en">CS · Sem 2</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">Redis 2 Py — 자료구조별 시간복잡도 실증 (최대 3,000배 속도 향상)</h3>
-              <h3 class="talk-title" data-i18n="en">Redis 2 Py — Empirical Time-Complexity Benchmark (Up to 3,000× Speedup)</h3>
-              <p class="talk-detail" data-i18n="ko">해시 테이블·이중 연결 리스트·LRU·스킵 리스트 직접 구현 및 10만 건 벤치마크(LRU 축출 2,090 µs→0.70 µs, 27/27 테스트 통과 · 포스터)</p>
-              <p class="talk-detail" data-i18n="en">Implemented Hash Table, Doubly Linked List, LRU Cache, and Skip List from scratch; benchmarked at 100k items (LRU eviction 2,090 µs → 0.70 µs, 27/27 tests passing).</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.11</span>
-            <span class="talk-cat"><span data-i18n="ko">수학 (적분)</span><span data-i18n="en">Calculus</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">키보드 적분 — Logitech K380 정적분 부피 모델링 (오차 0.79%)</h3>
-              <h3 class="talk-title" data-i18n="en">Definite-Integral Volume Modeling of Logitech K380 Keyboard (0.79% Error)</h3>
-              <p class="talk-detail" data-i18n="ko">Blender STL 0.1 mm 단면 계측 + 사다리꼴·사분원·79개 키캡 원기둥 정적분 = 382.6 cm³ vs CAD 379.5 cm³ (발표 15p·보고서)</p>
-              <p class="talk-detail" data-i18n="en">Measured 0.1 mm cross-sections from STL in Blender; piecewise integral + 79 keycaps yielded 382.6 cm³ vs. 379.5 cm³ CAD ground truth (0.79% error).</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.06</span>
-            <span class="talk-cat"><span data-i18n="ko">정보 1학기</span><span data-i18n="en">CS · Sem 1</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">MNA를 활용한 회로 자동 해석 시뮬레이터 (A0 포스터 + 구현)</h3>
-              <h3 class="talk-title" data-i18n="en">Automatic DC Circuit Simulator via Modified Nodal Analysis (A0 Poster)</h3>
-              <p class="talk-detail" data-i18n="ko">희소 인접리스트 그래프 → 인덱스 컴파일 → MNA 스탬핑 → numpy.linalg.solve (휘트스톤 브릿지 검증, circuit-rl로 확장)</p>
-              <p class="talk-detail" data-i18n="en">Adjacency-list graph compilation, conductance/voltage-source stamping, and dense linear solve verified on Wheatstone bridge networks.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.05</span>
-            <span class="talk-cat"><span data-i18n="ko">물리학 (단독)</span><span data-i18n="en">Physics (Solo)</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">열역학과 LLM — 카르노·볼츠만·깁스에서 섀넌·KL·교차 엔트로피까지</h3>
-              <h3 class="talk-title" data-i18n="en">Thermodynamics &amp; LLMs — From Carnot/Boltzmann/Gibbs to Cross-Entropy Loss</h3>
-              <p class="talk-detail" data-i18n="ko">비가역성과 통계역학적 엔트로피의 정립에서 정보이론·KL 다이버전스 비음성 증명·LLM 손실함수까지의 수학적 계보 발표</p>
-              <p class="talk-detail" data-i18n="en">Traced entropy from classical thermodynamics and statistical mechanics to Shannon information, KL non-negativity proof, and language-model cross-entropy loss.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.06</span>
-            <span class="talk-cat"><span data-i18n="ko">생명과학 1학기</span><span data-i18n="en">Biology · Sem 1</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">AlphaFold3 단백질 구조 예측 &amp; Temporal World Model 아키텍처 제안</h3>
-              <h3 class="talk-title" data-i18n="en">AlphaFold3 Protein Prediction &amp; Temporal World Model Proposal</h3>
-              <p class="talk-detail" data-i18n="ko">원자 단위 확산 모델의 물리적 도달 궤적 부재 한계를 분석하고 통합 입력부 + Temporal Generator 결합 구조 제안</p>
-              <p class="talk-detail" data-i18n="en">Analyzed non-physical denoising trajectories in AlphaFold3 diffusion and proposed pairing its unified atomic encoder with a continuous temporal generator.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.11</span>
-            <span class="talk-cat"><span data-i18n="ko">생명과학 2학기</span><span data-i18n="en">Biology · Sem 2</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">3세대 유전자 가위 CRISPR-Cas9 기반 겸상적혈구병 치료 (카스게비 / Casgevy)</h3>
-              <h3 class="talk-title" data-i18n="en">CRISPR-Cas9 Therapy for Sickle Cell Disease (Casgevy)</h3>
-              <p class="talk-detail" data-i18n="ko">BCL11A 적혈구 특이적 인핸서 편집 → γ-글로빈·HbF 유도 기전, 체외 조혈모세포 편집 및 염기교정·LNP 체내 전달 동향 발표(14p)</p>
-              <p class="talk-detail" data-i18n="en">Explained BCL11A erythroid enhancer editing, HbF induction, ex-vivo HSC transplantation workflow, and base-editing / LNP in-vivo delivery frontiers.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.05 &amp; 07</span>
-            <span class="talk-cat"><span data-i18n="ko">화학 (단독)</span><span data-i18n="en">Chemistry (Solo)</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">반도체의 화학 — 웨이퍼·유기물 라디칼·금속 세정·HF 선택 식각·열산화</h3>
-              <h3 class="talk-title" data-i18n="en">Chemistry of Semiconductors — Cleaning, Selective HF Etching &amp; Thermal Oxidation</h3>
-              <p class="talk-detail" data-i18n="ko">실리콘 웨이퍼의 산화·라디칼 반응, 금속 이온 제거, Si 대비 약 1,000배 빠른 불산(HF)의 SiO₂ 선택적 식각과 800 °C 열산화 발표 (Keynote)</p>
-              <p class="talk-detail" data-i18n="en">Presented chemical mechanisms across silicon wafer fabrication: radical oxidation, trace-metal cleaning, ~1,000× selective HF SiO₂ etching, and 800 °C thermal oxidation.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="inquiry">
-            <span class="talk-date">2026.05–11</span>
-            <span class="talk-cat"><span data-i18n="ko">국어 · 통계 · 인문</span><span data-i18n="en">Stats &amp; Humanities</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">『벌거벗은 통계학』(출구조사 3.16σ 분석) · 「고요한 시대」 미디어 리터러시 · 입시교육 칼럼</h3>
-              <h3 class="talk-title" data-i18n="en">Naked Statistics (3.16σ Exit-Poll Analysis) · Media Literacy Talk · Education Column</h3>
-              <p class="talk-detail" data-i18n="ko">중심극한정리·자기선택 편향 분석 포스터/보고서, AI 시대 언어 매체 발표, 역사적 관점의 입시교육 비평 칼럼</p>
-              <p class="talk-detail" data-i18n="en">Statistical self-selection bias analysis of a 3.16σ exit-poll miss, book presentation on AI-era media literacy, and a historical essay on exam culture.</p>
-            </div>
-          </div>
-
-          <!-- Exchange & Leadership -->
-          <div class="talk-row" data-category="exchange">
-            <span class="talk-date">2026.09.18</span>
-            <span class="talk-cat" style="color:var(--blue);"><span data-i18n="ko">노벨상 교류</span><span data-i18n="en">Nobel Roundtable</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">노벨 생리의학상 수상자 Craig Mello와 함께하는 비공개 원탁토론 참가</h3>
-              <h3 class="talk-title" data-i18n="en">Private Roundtable with Nobel Laureate Prof. Craig Mello</h3>
-              <p class="talk-detail" data-i18n="ko">RNAi 발견자 크레이그 멜로 교수와의 비공개 학술 원탁토론 참여 및 소감문 작성</p>
-              <p class="talk-detail" data-i18n="en">Participated in a closed-door academic roundtable discussion with 2006 Nobel Prize in Physiology or Medicine laureate Craig Mello.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="exchange">
-            <span class="talk-date">2026.05 &amp; 10</span>
-            <span class="talk-cat"><span data-i18n="ko">국외 진로탐구</span><span data-i18n="en">Overseas Research</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">MIT Media Lab/CSAIL · Harvard Kempner · Princeton PLI 사전 연구 및 질문지</h3>
-              <h3 class="talk-title" data-i18n="en">MIT CSAIL · Harvard Kempner · Princeton PLI Research Field Study</h3>
-              <p class="talk-detail" data-i18n="ko">Recursive LMs, 양자화·해석가능성, Mamba 3·학내 GPU 클러스터 운영을 주제로 한 LLM 연구자 진로 탐구</p>
-              <p class="talk-detail" data-i18n="en">Pre-visit research dossier and faculty inquiry plan spanning Recursive LMs, quantization/interpretability, and Mamba 3 / academic GPU cluster operations.</p>
-            </div>
-          </div>
-
-          <div class="talk-row" data-category="exchange">
-            <span class="talk-date">2026</span>
-            <span class="talk-cat"><span data-i18n="ko">교육 · 제안 · 자치</span><span data-i18n="en">Training &amp; Leadership</span></span>
-            <div>
-              <h3 class="talk-title" data-i18n="ko">네이버 데이터·ML 부트캠프 수료 · KEDI AI 심화연구반 지원 &amp; 장기 ML 연구 제안 · 전교부회장 입후보</h3>
-              <h3 class="talk-title" data-i18n="en">Naver Data/ML Bootcamp · KEDI AI Research Proposals · Student Council VP Candidacy</h3>
-              <p class="talk-detail" data-i18n="ko">Adaptive Exploration GRPO, 2개년 AI 모델 붕괴 조기경보 지표, VAE+XGBoost 하이브리드 FDS 연구계획서 작성 및 2027학년도 전교부회장 입후보</p>
-              <p class="talk-detail" data-i18n="en">Completed Naver Data Analysis &amp; ML Bootcamp; authored research proposals on Adaptive GRPO, Model Collapse early-warning indicators, and VAE+XGBoost FDS; ran for 2027 Student Council Vice President.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 6: TECHNICAL STACK -->
-    <section id="stack" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">06 · TECHNICAL STACK</span>
-            <h2 class="section-title">
-              <span data-i18n="ko">기술 스택</span>
-              <span data-i18n="en">Technical Stack</span>
-            </h2>
-          </div>
-        </div>
-
-        <div class="stack-group-grid">
-          <div class="stack-box">
-            <h3>AI / ML &amp; Research</h3>
-            <div class="chip-list">
-              <span class="chip">PyTorch</span>
-              <span class="chip">JAX</span>
-              <span class="chip">Flax NNX</span>
-              <span class="chip">Pallas-TPU</span>
-              <span class="chip">ONNX Runtime</span>
-              <span class="chip">Transformers</span>
-              <span class="chip">vLLM</span>
-              <span class="chip">Gymnasium</span>
-              <span class="chip">Kiwi</span>
-              <span class="chip">PaddleOCR / PP-FormulaNet</span>
-              <span class="chip">mDeBERTa-v3</span>
-              <span class="chip">NumPy / SciPy</span>
-            </div>
-          </div>
-
-          <div class="stack-box">
-            <h3>Systems &amp; Low-Level</h3>
-            <div class="chip-list">
-              <span class="chip">Pure C (ML Forward/Backward)</span>
-              <span class="chip">C++ (ESP32-S3 / DW3000 / MPU6050)</span>
-              <span class="chip">ESP-NOW</span>
-              <span class="chip">Rust (Tauri v2)</span>
-              <span class="chip">Swift (iPadOS / macOS CoreAudio)</span>
-              <span class="chip">Luau (Roblox / StudioMCP)</span>
-              <span class="chip">Fritzing / Blender</span>
-            </div>
-          </div>
-
-          <div class="stack-box">
-            <h3>Backend &amp; Infrastructure</h3>
-            <div class="chip-list">
-              <span class="chip">Python (FastAPI / Starlette / uv)</span>
-              <span class="chip">Node.js / TypeScript (0-dep)</span>
-              <span class="chip">PostgreSQL (pgvector / Neon / Drizzle)</span>
-              <span class="chip">SQLite</span>
-              <span class="chip">Redis / Upstash</span>
-              <span class="chip">Docker Compose</span>
-              <span class="chip">Caddy TLS</span>
-              <span class="chip">AWS Lightsail / EC2</span>
-              <span class="chip">OpenTelemetry</span>
-              <span class="chip">GitHub Actions / Sentry</span>
-            </div>
-          </div>
-
-          <div class="stack-box">
-            <h3>Frontend, Mobile &amp; Interactive</h3>
-            <div class="chip-list">
-              <span class="chip">Kotlin (Jetpack Compose / Hilt / Room)</span>
-              <span class="chip">Naver Map SDK</span>
-              <span class="chip">Flutter / Dart (Native Widgets)</span>
-              <span class="chip">Next.js / React</span>
-              <span class="chip">Three.js / R3F / Rapier</span>
-              <span class="chip">Remotion + React Flow</span>
-              <span class="chip">Chrome Extension (MV3)</span>
-              <span class="chip">Godot 4.7</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>© 2026 Inha Hwang (황인하 · HyperBlaze)</span>
-      <div class="footer-links">
-        <a href="https://github.com/HyperBlaze456" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/instructkr" target="_blank" rel="noopener noreferrer">Instruct.kr</a>
-        <a href="./PORTFOLIO_2026.md">PORTFOLIO_2026.md</a>
-      </div>
-    </div>
-  </footer>
+    <footer class="cv-footer">
+      <span>Inha Hwang (황인하 · @HyperBlaze456)</span>
+      <span><a href="./PORTFOLIO_2026.md">Full Markdown Archive</a></span>
+    </footer>
+  </div>
 
   <script src="app.js"></script>
 </body>

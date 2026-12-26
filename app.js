@@ -1,74 +1,81 @@
 (() => {
   const html = document.documentElement;
-  const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
+  const viewTabs = Array.from(document.querySelectorAll(".view-tab"));
+  const resumePanel = document.getElementById("view-resume");
+  const archivePanel = document.getElementById("view-archive");
+  const langButtons = Array.from(document.querySelectorAll("[data-lang-target]"));
   const themeBtn = document.getElementById("theme-toggle");
-  const tabButtons = Array.from(document.querySelectorAll(".tab-btn"));
-  const talkRows = Array.from(document.querySelectorAll(".talk-row"));
-  const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
-  const sections = Array.from(document.querySelectorAll("main section[id]"));
+  const printBtn = document.getElementById("print-btn");
+
+  function applyView(view, updateHash) {
+    const target = view === "archive" ? "archive" : "resume";
+    viewTabs.forEach((tab) => {
+      const active = tab.dataset.view === target;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    if (resumePanel) resumePanel.hidden = target !== "resume";
+    if (archivePanel) archivePanel.hidden = target !== "archive";
+    if (updateHash) {
+      const nextHash = target === "archive" ? "#archive" : "#resume";
+      if (window.location.hash !== nextHash) {
+        history.replaceState(null, "", nextHash);
+      }
+    }
+  }
 
   function applyLang(lang) {
-    const valid = ["bi", "ko", "en"].includes(lang) ? lang : "bi";
-    html.setAttribute("data-lang", valid);
-    html.setAttribute("lang", valid === "en" ? "en" : "ko");
+    const target = lang === "en" ? "en" : "ko";
+    html.setAttribute("data-lang", target);
+    html.setAttribute("lang", target);
     langButtons.forEach((btn) => {
-      const isActive = btn.dataset.langTarget === valid;
-      btn.classList.toggle("active", isActive);
-      btn.setAttribute("aria-pressed", String(isActive));
+      const active = btn.dataset.langTarget === target;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
     });
     try {
-      localStorage.setItem("hb-portfolio-lang", valid);
+      localStorage.setItem("hb-cv-lang", target);
     } catch (_) {}
   }
 
   function applyTheme(theme) {
-    const valid = theme === "dark" ? "dark" : "light";
-    html.setAttribute("data-theme", valid);
+    const target = theme === "dark" ? "dark" : "light";
+    html.setAttribute("data-theme", target);
     if (themeBtn) {
-      themeBtn.textContent = valid === "dark" ? "☀" : "☾";
+      themeBtn.textContent = target === "dark" ? "Light" : "Dark";
       themeBtn.setAttribute(
         "aria-label",
-        valid === "dark" ? "Switch to light theme" : "Switch to dark theme"
+        target === "dark" ? "Switch to light mode" : "Switch to dark mode"
       );
     }
     try {
-      localStorage.setItem("hb-portfolio-theme", valid);
+      localStorage.setItem("hb-cv-theme", target);
     } catch (_) {}
   }
 
-  function applyTalkFilter(category) {
-    tabButtons.forEach((btn) => {
-      const isActive = btn.dataset.filter === category;
-      btn.classList.toggle("active", isActive);
-      btn.setAttribute("aria-selected", String(isActive));
-    });
-    talkRows.forEach((row) => {
-      const match = category === "all" || row.dataset.category === category;
-      row.classList.toggle("hidden", !match);
-    });
-  }
-
-  // Initialize language
-  let savedLang = "bi";
+  // Init language (default KO)
+  let savedLang = "ko";
   try {
-    savedLang = localStorage.getItem("hb-portfolio-lang") || "bi";
+    savedLang = localStorage.getItem("hb-cv-lang") || "ko";
   } catch (_) {}
   applyLang(savedLang);
 
-  // Initialize theme
-  let savedTheme = null;
+  // Init theme (default light for resume clarity unless user toggled)
+  let savedTheme = "light";
   try {
-    savedTheme = localStorage.getItem("hb-portfolio-theme");
+    savedTheme = localStorage.getItem("hb-cv-theme") || "light";
   } catch (_) {}
-  if (!savedTheme) {
-    savedTheme =
-      window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
-        ? "dark"
-        : "light";
-  }
   applyTheme(savedTheme);
 
-  // Event listeners
+  // Init view from URL hash
+  const initialView = window.location.hash === "#archive" ? "archive" : "resume";
+  applyView(initialView, false);
+
+  // Listeners
+  viewTabs.forEach((tab) => {
+    tab.addEventListener("click", () => applyView(tab.dataset.view, true));
+  });
+
   langButtons.forEach((btn) => {
     btn.addEventListener("click", () => applyLang(btn.dataset.langTarget));
   });
@@ -80,25 +87,13 @@
     });
   }
 
-  tabButtons.forEach((btn) => {
-    btn.addEventListener("click", () => applyTalkFilter(btn.dataset.filter));
-  });
-
-  // Active section highlight in nav
-  if ("IntersectionObserver" in window && sections.length && navLinks.length) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.getAttribute("id");
-            navLinks.forEach((link) => {
-              link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
-            });
-          }
-        });
-      },
-      { rootMargin: "-25% 0px -65% 0px" }
-    );
-    sections.forEach((sec) => observer.observe(sec));
+  if (printBtn) {
+    printBtn.addEventListener("click", () => {
+      window.print();
+    });
   }
+
+  window.addEventListener("hashchange", () => {
+    applyView(window.location.hash === "#archive" ? "archive" : "resume", false);
+  });
 })();
