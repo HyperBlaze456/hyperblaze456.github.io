@@ -15,7 +15,7 @@ GitHub: [`@HyperBlaze456`](https://github.com/HyperBlaze456) · Community & Open
 
 | 구분 (Category) | 핵심 성과 (Key Highlights) |
 | :--- | :--- |
-| **🏆 주요 수상 & 전국 본선**<br>*Flagship Awards & Finals* | • **2026 AI 동행 데모데이 전국 본선 장관상** (과기정통부/한국과학창의재단, 책임·안전 AI 분과 — **TOPA**)<br>• **사제동행 2026 프롬프트 엔지니어링 학생경진대회 부산 최우수상** (부산시교육청, 팀 DORO 대표 — **모두바다/동행**)<br>• **제17회 전국 창의적 문제해결능력 경진대회 은상** (고등부 — AI 학습코치 **하루쌤 2.0**)<br>• **2026 부산 청소년과학탐구대회 과학토론 금상** (데이터센터 SMR 반대 / AI 의료진단 편향·신뢰성)<br>• **2026 전국 과학영재 창의연구(R&E) 전국 본선 진출** *(결과 대기중)* (정보1B — **UWB·IMU GaitFusion**) |
+| **🏆 주요 수상 & 전국 본선**<br>*Flagship Awards & Finals* | • **2026 AI 동행 데모데이 전국 본선 장관상** (과기정통부/한국과학창의재단, 책임·안전 AI 분과 — **TOPA**)<br>• **사제동행 2026 프롬프트 엔지니어링 학생경진대회 부산 최우수상** (부산시교육청, 팀 DORO 대표 — **모두바다/동행**)<br>• **제17회 전국 창의적 문제해결능력 경진대회 은상** (고등부)<br>• **2026 부산 청소년과학탐구대회 과학토론 금상** (데이터센터 SMR 반대 / AI 의료진단 편향·신뢰성)<br>• **2026 전국 과학영재 창의연구(R&E) 전국 본선 진출** *(결과 대기중)* (정보1B — **UWB·IMU GaitFusion**) |
 | **🏁 해커톤 · 예정 발표**<br>*Hackathons & Upcoming Talks* | • **CNU 연계 프로젝트 2027년 발표자 선정 (발표 예정)** (`cnu_cosmetics` · `CNU_mmqa` / SemEval 2027)<br>• 랄프톤 3기 해커톤 출품 (`MOA` — Flutter + 잠금화면 위젯) · 삼성휴먼테크논문대상 준비 (`conserving-rl`) |
 | **🌐 Instruct.kr 오픈소스 · 세미나**<br>*Instruct.kr Open-Source & Talks* | • **PyTorch 스터디 리드** & 옵티마이저 스터디 참여<br>• [`nanokimi.c`](https://github.com/instructkr/nanokimi.c) (1,500 LOC 순수 C Kimi K3, 18 commits, PyTorch 수치 동등성·26× O(1) 디코더)<br>• [`ml-presentation-anim`](https://github.com/instructkr/ml-presentation-anim) (3Blue1Brown 스타일 Remotion+React Flow 발표 엔진 구축, 34 commits) & **LLM/인프라 논문 세미나 10회 발제** |
 | **🔬 독립 AI/ML & 시스템 연구**<br>*Independent AI/ML Research* | • ACL 2027 Special Theme Track 대응 LLM 동질화 연구 (`homogenization-llm`) · 옴니모달 잠재공간 73-run 인과 분석 (`omni-gap-plato`) · DeepSeek-V4 Pallas-TPU 커널 자동 최적화 (`auto-jax-kernel`) · Flax NNX Kimi GDA (`kimi-gated-delta-attn`) |
@@ -70,18 +70,9 @@ GitHub: [`@HyperBlaze456`](https://github.com/HyperBlaze456) · Community & Open
 
 ---
 
-### 1.3 하루쌤 2.0 — 신뢰도·인과 검증 기반 학교 AI 학습코치 재설계 (`CPS17`)
-> **🥈 은상 (Silver Prize, National)** · 제17회 전국 창의적 문제해결능력 경진대회 고등부 (2026.08)  
-> **Repo**: `Desktop/contest/cps17`  
-> **English**: *HaruSsaem 2.0 — Calibrated, Anti-Feedback-Loop AI Learning Coach Architecture*
-
-- **핵심 분석 | Root-Cause Diagnosis**: 기존 AI 학습코치 '하루쌤 1.0'의 10개 학생·교사·학부모 민원을 교차 분석해, 문제의 본질이 데이터 부족이 아니라 **검증 없는 확정적 개인화**에서 파생된 4대 구조 오류(프록시 타당성 오류, 판단 고착·자기확증 피드백 루프, 성과 편향 목적함수, 정보 흐름 설계 실패)임을 규명.
-  - *Diagnosed 10 real-world stakeholder grievances into four structural failure modes: proxy validity errors, self-confirming feedback-loop lock-in, narrow outcome objectives ignoring psychological cost, and leaked information flows.*
-- **시스템 설계 | System Redesign (신규 감지 채널 0개 원칙)**:
-  - **정보 축소 및 3등급 권한 분리**: 기존 9개 지표 중 환경 교란 지표 3종(접속 시간·학습 시간대·카메라 집중도)을 명시적 배제(카메라는 수집 중단)하고, 선택 6종을 `수준 근거` / `해석 보조` / `보호 입력(비대칭)`으로 권한 분리.
-  - **연습(85–90%) / 공통 기준 문제(10–15%) 표집 분리**: AI 추천 연습 결과로는 수준을 변경하지 못하게 차단하고, 공통 기준 문제 표집·근거 만료(2–4주)·학생 이의 제기로 자기확증 루프를 구조적으로 해체.
-  - **9대 판단 원칙 & 3분기 파이프라인**: 자동 처리 3모드(근거 수렴 조정 / 무판단 안전 기본값 / 원인 비단정 보호) · 2주 한시적 판단 보류(20% 배포 게이트) · 교사 확인 큐 · 삼자 공개 필터(학생 최대 / 교사 필요 최소 / 학부모 사실 요약)를 설계하고 민원 10사례 및 신규 학생 A/B/C로 일관성 검증.
-  - *Redesigned with zero new surveillance channels: dropped 3 environment-confounded signals, separated practice vs. standardized benchmark sampling (85–90% / 10–15%) to break self-confirming loops, codified 9 decision principles with a 20% deferral gate, and validated across all 10 grievances plus 3 unseen student stress cases.*
+### 1.3 제17회 전국 창의적 문제해결능력 경진대회
+> **🥈 은상 (Silver Prize, National)** · 고등부 (2026.08)  
+> **English**: *17th National Creative Problem Solving Competition, High School Division (Silver Prize)*
 
 ---
 
